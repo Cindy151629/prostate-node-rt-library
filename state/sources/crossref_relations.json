@@ -2043,5 +2043,161 @@
     "relations": {},
     "updates": [],
     "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID36605290": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:47.971877+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.ctro.2022.100571",
+    "doi": "10.1016/j.ctro.2022.100571",
+    "title": [
+      "Elective nodal radiotherapy with a gapless radiation field junction for oligorecurrent prostate cancer after previous radiotherapy"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID37035766": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:48.294053+00:00",
+    "url": "https://api.crossref.org/works/10.1259%2Fbjro.20220030",
+    "doi": "10.1259/bjro.20220030",
+    "title": [
+      "Outcomes following external beam radiotherapy to the prostate and pelvic lymph nodes in addition to androgen deprivation therapy in non-metastatic prostate adenocarcinoma with regional lymph node involvement: a retrospective cohort study"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID37629732": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:48.723529+00:00",
+    "url": "https://api.crossref.org/works/10.3390%2Fmedicina59081442",
+    "doi": "10.3390/medicina59081442",
+    "title": [
+      "Stereotactic Body Radiotherapy for Lymph-Nodal Oligometastatic Prostate Cancer: A Multicenter Retrospective Experience"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID38047214": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:49.070594+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.adro.2023.101290",
+    "doi": "10.1016/j.adro.2023.101290",
+    "title": [
+      "Elective Nodal Irradiation for Oligorecurrent Nodal Prostate Cancer: Interobserver Variability in the PEACE V-STORM Randomized Phase 2 Trial"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID35476942": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:49.464904+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.radonc.2022.04.020",
+    "doi": "10.1016/j.radonc.2022.04.020",
+    "title": [
+      "Oligorecurrent nodal prostate cancer: Radiotherapy quality assurance of the randomized PEACE V-STORM phase II trial"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID35954430": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:49.823824+00:00",
+    "url": "https://api.crossref.org/works/10.3390%2Fcancers14153766",
+    "doi": "10.3390/cancers14153766",
+    "title": [
+      "Salvage Nodal Radiotherapy as Metastasis-Directed Therapy for Oligorecurrent Prostate Cancer Detected by Positron Emission Tomography Shows Favorable Outcome in Long-Term Follow-Up"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID32451312": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:50.212054+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.euo.2020.04.004",
+    "doi": "10.1016/j.euo.2020.04.004",
+    "title": [
+      "PSMA-PET/CT–based Lymph Node Atlas for Prostate Cancer Patients Recurring After Primary Treatment: Clinical Implications for Salvage Radiation Therapy"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID33386290": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:50.600877+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.euf.2020.12.010",
+    "doi": "10.1016/j.euf.2020.12.010",
+    "title": [
+      "The Multicenter, Randomized, Phase 2 PEACE V-STORM Trial: Defining the Best Salvage Treatment for Oligorecurrent Nodal Prostate Cancer Metastases"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID34323648": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:50.916703+00:00",
+    "url": "https://api.crossref.org/works/10.1080%2F0284186x.2021.1955970",
+    "doi": "10.1080/0284186x.2021.1955970",
+    "title": [
+      "Progression-free survival in patients with <sup>68</sup>Ga-PSMA-PET-directed SBRT for lymph node oligometastases"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID34651242": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:51.400829+00:00",
+    "url": "https://api.crossref.org/works/10.1007%2Fs10585-021-10126-7",
+    "doi": "10.1007/s10585-021-10126-7",
+    "title": [
+      "Stereotactic body radiotherapy to lymph nodes in oligoprogressive castration-resistant prostate cancer patients: a post hoc analysis from two phase I clinical trials"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID32398040": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:51.709176+00:00",
+    "url": "https://api.crossref.org/works/10.1186%2Fs12885-020-06911-4",
+    "doi": "10.1186/s12885-020-06911-4",
+    "title": [
+      "PEACE V – Salvage Treatment of OligoRecurrent nodal prostate cancer Metastases (STORM): a study protocol for a randomized controlled phase II trial"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID32583860": {
+    "status": "checked",
+    "checked_at": "2026-11-30T09:53:52.102594+00:00",
+    "url": "https://api.crossref.org/works/10.1093%2Fjrr%2Frraa044",
+    "doi": "10.1093/jrr/rraa044",
+    "title": [
+      "Long-term clinical outcomes of salvage pelvic radiation therapy for oligo-recurrent pelvic lymph nodes after definitive external-beam radiation therapy for non-metastatic prostate cancer"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
   }
 }

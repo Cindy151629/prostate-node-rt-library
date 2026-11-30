@@ -2,12 +2,12 @@
   "PMID42457456": {
     "id": "PMID42457456",
     "seed_id": "G002",
-    "checked_at": "2026-09-14T10:02:15.687318+00:00",
+    "checked_at": "2026-11-30T09:54:17.102422+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 937,
+    "page_chars": 961,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.eururo.2026.04.014",
     "attempts": [
@@ -47,12 +47,12 @@
   "PMID42457454": {
     "id": "PMID42457454",
     "seed_id": "G001",
-    "checked_at": "2026-09-14T10:02:15.685615+00:00",
+    "checked_at": "2026-11-30T09:54:16.867017+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 945,
+    "page_chars": 969,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.eururo.2026.04.013",
     "attempts": [
@@ -66,7 +66,7 @@
   "PMID40940889": {
     "id": "PMID40940889",
     "seed_id": "G005",
-    "checked_at": "2026-09-14T10:02:15.689033+00:00",
+    "checked_at": "2026-11-30T09:54:17.924074+00:00",
     "body_confirmed": true,
     "pmcid": "PMC12427371",
     "status": "body_obtained",
@@ -109,7 +109,7 @@
   "PMID38421252": {
     "id": "PMID38421252",
     "seed_id": "G006",
-    "checked_at": "2026-09-14T10:02:15.692175+00:00",
+    "checked_at": "2026-11-30T09:54:44.175819+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "access_restricted",
@@ -522,12 +522,12 @@
   "PMID40516971": {
     "id": "PMID40516971",
     "seed_id": "G004",
-    "checked_at": "2026-09-14T10:02:15.687881+00:00",
+    "checked_at": "2026-11-30T09:54:17.596403+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 892,
+    "page_chars": 916,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.semradonc.2025.04.013",
     "attempts": [
@@ -3702,7 +3702,7 @@
   "PMID29626845": {
     "id": "PMID29626845",
     "seed_id": "X018",
-    "checked_at": "2026-09-14T09:56:58.219969+00:00",
+    "checked_at": "2026-11-30T09:53:52.104563+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "access_restricted",
@@ -3719,12 +3719,12 @@
   "PMID30503072": {
     "id": "PMID30503072",
     "seed_id": "X019",
-    "checked_at": "2026-09-14T09:56:59.488953+00:00",
+    "checked_at": "2026-11-30T09:53:52.252602+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 956,
+    "page_chars": 980,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.eururo.2018.10.044",
     "attempts": [
@@ -3738,12 +3738,12 @@
   "PMID31177044": {
     "id": "PMID31177044",
     "seed_id": "X020",
-    "checked_at": "2026-09-14T09:57:00.859881+00:00",
+    "checked_at": "2026-11-30T09:53:53.149528+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 944,
+    "page_chars": 962,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.radonc.2019.05.016",
     "attempts": [
@@ -3757,7 +3757,7 @@
   "PMID31673659": {
     "id": "PMID31673659",
     "seed_id": "X021",
-    "checked_at": "2026-09-14T09:57:01.636764+00:00",
+    "checked_at": "2026-11-30T09:53:53.455138+00:00",
     "body_confirmed": true,
     "pmcid": "PMC6817538",
     "status": "body_obtained",
@@ -3802,18 +3802,16 @@
   "PMID29315174": {
     "id": "PMID29315174",
     "seed_id": "X022",
-    "checked_at": "2026-09-14T09:57:02.449711+00:00",
+    "checked_at": "2026-11-30T09:54:14.108003+00:00",
     "body_confirmed": false,
     "pmcid": "",
-    "status": "publisher_page_unconfirmed",
-    "identity_hint": true,
-    "page_chars": 166887,
-    "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
+    "status": "access_restricted",
+    "reason": "https://doi.org/10.1097/coc.0000000000000419: HTTP Error 403: Forbidden",
     "url": "https://doi.org/10.1097/coc.0000000000000419",
     "attempts": [
       {
         "url": "https://doi.org/10.1097/coc.0000000000000419",
-        "status": "publisher_page_unconfirmed"
+        "status": "access_restricted"
       }
     ],
     "index_open_access": false
@@ -3821,12 +3819,12 @@
   "PMID26895459": {
     "id": "PMID26895459",
     "seed_id": "X024",
-    "checked_at": "2026-09-14T09:57:03.174994+00:00",
+    "checked_at": "2026-11-30T09:54:14.321001+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 912,
+    "page_chars": 914,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.advms.2016.01.003",
     "attempts": [
@@ -3840,12 +3838,12 @@
   "PMID25326142": {
     "id": "PMID25326142",
     "seed_id": "X025",
-    "checked_at": "2026-09-14T09:57:05.111437+00:00",
+    "checked_at": "2026-11-30T09:54:14.769150+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": true,
-    "page_chars": 96846,
+    "page_chars": 82584,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1007/s00066-014-0763-5",
     "attempts": [
