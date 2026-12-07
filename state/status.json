@@ -1,19 +1,19 @@
 {
-  "last_attempt": "2026-11-30T09:51:36.201184+00:00",
+  "last_attempt": "2026-12-07T09:49:48.921782+00:00",
   "attempt_state": "success",
-  "last_local_validation": "2026-11-30T09:54:44.773436+00:00",
-  "current_hash": "0d7044706dfa8823a0ca8f8c5e01a0df8bbca087c56f1e063b5ebc9d09b24e40",
-  "last_run_id": "2026-11-30T09-51-36.201184+00-00-4373f119",
+  "last_local_validation": "2026-12-07T10:01:25.337931+00:00",
+  "current_hash": "333e2142a96bb3e8549295d12e9720b09ef512252627cc71af7cba5ef7e36b97",
+  "last_run_id": "2026-12-07T09-49-48.921782+00-00-f9738eb4",
   "counts": {
     "reading": 175,
-    "registry": 1073,
-    "pending": 861,
+    "registry": 1076,
+    "pending": 864,
     "excluded": 35,
     "important": 3,
     "conflicts": 0
   },
-  "new_candidates": 2,
-  "updated_candidates": 10,
+  "new_candidates": 3,
+  "updated_candidates": 3,
   "new_reading": 0,
   "full_sources_success": true
 }

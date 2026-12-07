@@ -92,7 +92,7 @@
   "PMID38421243": {
     "id": "PMID38421243",
     "seed_id": "G007",
-    "checked_at": "2026-09-14T10:02:16.565600+00:00",
+    "checked_at": "2026-12-07T09:54:51.374289+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "access_restricted",
@@ -126,12 +126,12 @@
   "PMID37730526": {
     "id": "PMID37730526",
     "seed_id": "G008",
-    "checked_at": "2026-09-14T10:02:16.985907+00:00",
+    "checked_at": "2026-12-07T09:54:51.543070+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 904,
+    "page_chars": 925,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.euo.2023.09.002",
     "attempts": [
@@ -145,7 +145,7 @@
   "PMID38186065": {
     "id": "PMID38186065",
     "seed_id": "G009",
-    "checked_at": "2026-09-14T10:02:16.987598+00:00",
+    "checked_at": "2026-12-07T09:54:52.381469+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
@@ -164,12 +164,12 @@
   "PMID36372736": {
     "id": "PMID36372736",
     "seed_id": "G010",
-    "checked_at": "2026-09-14T10:02:16.991812+00:00",
+    "checked_at": "2026-12-07T09:54:53.590252+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 926,
+    "page_chars": 947,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.euo.2022.10.002",
     "attempts": [
@@ -183,7 +183,7 @@
   "PMID37296924": {
     "id": "PMID37296924",
     "seed_id": "G011",
-    "checked_at": "2026-09-14T10:02:16.992894+00:00",
+    "checked_at": "2026-12-07T09:54:54.131408+00:00",
     "body_confirmed": true,
     "pmcid": "PMC10251924",
     "status": "body_obtained",
@@ -209,18 +209,16 @@
   "PMID34812201": {
     "id": "PMID34812201",
     "seed_id": "G012",
-    "checked_at": "2026-09-14T10:02:16.999394+00:00",
+    "checked_at": "2026-12-07T09:55:21.260468+00:00",
     "body_confirmed": false,
     "pmcid": "",
-    "status": "publisher_page_unconfirmed",
-    "identity_hint": true,
-    "page_chars": 600889,
-    "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
+    "status": "access_restricted",
+    "reason": "https://doi.org/10.1097/mou.0000000000000946: HTTP Error 403: Forbidden",
     "url": "https://doi.org/10.1097/mou.0000000000000946",
     "attempts": [
       {
         "url": "https://doi.org/10.1097/mou.0000000000000946",
-        "status": "publisher_page_unconfirmed"
+        "status": "access_restricted"
       }
     ],
     "index_open_access": false
@@ -228,7 +226,7 @@
   "PMID35475128": {
     "id": "PMID35475128",
     "seed_id": "G013",
-    "checked_at": "2026-09-14T10:02:17.022676+00:00",
+    "checked_at": "2026-12-07T09:55:21.465359+00:00",
     "body_confirmed": true,
     "pmcid": "PMC8988794",
     "status": "body_obtained",
@@ -254,45 +252,51 @@
   "PMID33914101": {
     "id": "PMID33914101",
     "seed_id": "G015",
-    "checked_at": "2026-09-14T10:17:28.508959+00:00",
-    "body_confirmed": true,
+    "checked_at": "2026-12-07T09:58:29.922101+00:00",
+    "body_confirmed": false,
     "pmcid": "PMC8219546",
-    "status": "body_obtained",
-    "found_ids": {
-      "pmcid": "PMC8219546",
-      "pmcaid": "8219546",
-      "pmcaiid": "8219546",
-      "pmid": "33914101",
-      "doi": "10.1007/s00066-021-01778-1"
-    },
-    "body_chars": 26019,
-    "article_title": "Radiotherapy in nodal oligorecurrent prostate cancer",
-    "version": "PMC归档全文；出版社版/作者稿需结合归档信息逐条判断",
-    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219546/fullTextXML",
+    "status": "publisher_page_unconfirmed",
+    "identity_hint": true,
+    "page_chars": 101355,
+    "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
+    "url": "https://doi.org/10.1007/s00066-021-01778-1",
     "attempts": [
       {
         "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219546/fullTextXML",
-        "status": "body_obtained"
+        "status": "access_failed",
+        "error": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219546/fullTextXML: The read operation timed out"
+      },
+      {
+        "url": "https://doi.org/10.1007/s00066-021-01778-1",
+        "status": "publisher_page_unconfirmed"
       }
     ],
-    "body_sha256": "6bda57c6bc211e202b54c5cb37095d229ff8dcbdbaaa8cd4a260cf78d9c7dce6"
+    "indexed_fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8219546/",
+    "index_open_access": true,
+    "previous_confirmed_body": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219546/fullTextXML",
+      "checked_at": "2026-09-14T10:17:28.508959+00:00",
+      "verified_at": null,
+      "body_sha256": "6bda57c6bc211e202b54c5cb37095d229ff8dcbdbaaa8cd4a260cf78d9c7dce6",
+      "version": "PMC归档全文；出版社版/作者稿需结合归档信息逐条判断"
+    }
   },
   "PMID32861817": {
     "id": "PMID32861817",
     "seed_id": "G014",
-    "checked_at": "2026-09-14T10:17:27.548613+00:00",
+    "checked_at": "2026-12-07T09:56:12.117996+00:00",
     "body_confirmed": false,
     "pmcid": "PMC7736505",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 926,
+    "page_chars": 936,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.ijrobp.2020.08.034",
     "attempts": [
       {
         "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7736505/fullTextXML",
         "status": "access_failed",
-        "error": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7736505/fullTextXML: HTTP Error 404: Not Found"
+        "error": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7736505/fullTextXML: HTTP Error 500: "
       },
       {
         "url": "https://doi.org/10.1016/j.ijrobp.2020.08.034",
@@ -305,7 +309,7 @@
   "PMID32150055": {
     "id": "PMID32150055",
     "seed_id": "G016",
-    "checked_at": "2026-09-14T10:17:28.511838+00:00",
+    "checked_at": "2026-12-07T10:01:02.073555+00:00",
     "body_confirmed": true,
     "pmcid": "PMC7478562",
     "status": "body_obtained",
@@ -333,12 +337,12 @@
   "PMID31200844": {
     "id": "PMID31200844",
     "seed_id": "G018",
-    "checked_at": "2026-09-14T10:17:28.515800+00:00",
+    "checked_at": "2026-12-07T10:01:24.208897+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 927,
+    "page_chars": 948,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.euo.2019.02.001",
     "attempts": [
@@ -577,12 +581,12 @@
   "PMID32933887": {
     "id": "PMID32933887",
     "seed_id": "G017",
-    "checked_at": "2026-09-14T10:17:28.513975+00:00",
+    "checked_at": "2026-12-07T10:01:23.659372+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 938,
+    "page_chars": 959,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.euo.2020.08.005",
     "attempts": [

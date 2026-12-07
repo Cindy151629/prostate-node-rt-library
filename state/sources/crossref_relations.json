@@ -1,7 +1,7 @@
 {
   "PMID42457454": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:04.667905+00:00",
+    "checked_at": "2026-12-07T09:54:49.947804+00:00",
     "url": "https://api.crossref.org/works/10.1016%2Fj.eururo.2026.04.013",
     "doi": "10.1016/j.eururo.2026.04.013",
     "title": [
@@ -14,7 +14,7 @@
   },
   "PMID42457456": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:05.813059+00:00",
+    "checked_at": "2026-12-07T09:54:50.300743+00:00",
     "url": "https://api.crossref.org/works/10.1016%2Fj.eururo.2026.04.014",
     "doi": "10.1016/j.eururo.2026.04.014",
     "title": [
@@ -27,7 +27,7 @@
   },
   "PMID41421764": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:07.034087+00:00",
+    "checked_at": "2026-12-07T09:54:50.715560+00:00",
     "url": "https://api.crossref.org/works/10.1016%2Fj.annonc.2025.12.009",
     "doi": "10.1016/j.annonc.2025.12.009",
     "title": [
@@ -40,7 +40,7 @@
   },
   "PMID40516971": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:07.940993+00:00",
+    "checked_at": "2026-12-07T09:54:51.005242+00:00",
     "url": "https://api.crossref.org/works/10.1016%2Fj.semradonc.2025.04.013",
     "doi": "10.1016/j.semradonc.2025.04.013",
     "title": [
@@ -53,7 +53,7 @@
   },
   "PMID40940889": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:08.842014+00:00",
+    "checked_at": "2026-12-07T09:54:51.371133+00:00",
     "url": "https://api.crossref.org/works/10.3390%2Fcancers17172792",
     "doi": "10.3390/cancers17172792",
     "title": [
@@ -2194,6 +2194,98 @@
     "doi": "10.1093/jrr/rraa044",
     "title": [
       "Long-term clinical outcomes of salvage pelvic radiation therapy for oligo-recurrent pelvic lymph nodes after definitive external-beam radiation therapy for non-metastatic prostate cancer"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID29626845": {
+    "status": "checked",
+    "checked_at": "2026-12-07T09:54:47.191326+00:00",
+    "url": "https://api.crossref.org/works/10.1111%2Fbju.14241",
+    "doi": "10.1111/bju.14241",
+    "title": [
+      "Adjuvant radiation with androgen‐deprivation therapy for men with lymph node metastases after radical prostatectomy: identifying men who benefit"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID30503072": {
+    "status": "checked",
+    "checked_at": "2026-12-07T09:54:47.580030+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.eururo.2018.10.044",
+    "doi": "10.1016/j.eururo.2018.10.044",
+    "title": [
+      "Nodal Oligorecurrent Prostate Cancer: Anatomic Pattern of Possible Treatment Failure in Relation to Elective Surgical and Radiotherapy Treatment Templates"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID31177044": {
+    "status": "checked",
+    "checked_at": "2026-12-07T09:54:48.041142+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.radonc.2019.05.016",
+    "doi": "10.1016/j.radonc.2019.05.016",
+    "title": [
+      "Radiotherapy for node-positive prostate cancer: 2019 Recommendations of the Australian and New Zealand Radiation Oncology Genito-Urinary group"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID31673659": {
+    "status": "checked",
+    "checked_at": "2026-12-07T09:54:48.377222+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.adro.2019.06.006",
+    "doi": "10.1016/j.adro.2019.06.006",
+    "title": [
+      "11C-Choline PET Guided Salvage Radiation Therapy for Isolated Pelvic and Paraortic Nodal Recurrence of Prostate Cancer After Radical Prostatectomy: Rationale and Early Genitourinary or Gastrointestinal Toxicities"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID29315174": {
+    "status": "checked",
+    "checked_at": "2026-12-07T09:54:48.649314+00:00",
+    "url": "https://api.crossref.org/works/10.1097%2Fcoc.0000000000000419",
+    "doi": "10.1097/coc.0000000000000419",
+    "title": [
+      "Oligorecurrent Nodal Prostate Cancer"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID26895459": {
+    "status": "checked",
+    "checked_at": "2026-12-07T09:54:49.109364+00:00",
+    "url": "https://api.crossref.org/works/10.1016%2Fj.advms.2016.01.003",
+    "doi": "10.1016/j.advms.2016.01.003",
+    "title": [
+      "PET/CT and MRI directed extended salvage radiotherapy in recurrent prostate cancer with lymph node metastases"
+    ],
+    "type": "journal-article",
+    "relations": {},
+    "updates": [],
+    "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+  },
+  "PMID25326142": {
+    "status": "checked",
+    "checked_at": "2026-12-07T09:54:49.483803+00:00",
+    "url": "https://api.crossref.org/works/10.1007%2Fs00066-014-0763-5",
+    "doi": "10.1007/s00066-014-0763-5",
+    "title": [
+      "Adjuvant radiotherapy after salvage lymph node dissection because of nodal relapse of prostate cancer versus salvage lymph node dissection only",
+      "Adjuvante Strahlentherapie nach Salvage-Lymphadenektomie beim nodalen Prostatakarzinomrezidiv im Vergleich zur alleinigen Salvage-Lymphadenektomie"
     ],
     "type": "journal-article",
     "relations": {},

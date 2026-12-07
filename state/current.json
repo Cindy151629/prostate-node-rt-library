@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "topic": "前列腺癌＋淋巴结转移＋放疗",
-  "created_at": "2026-11-30T09:51:36.201184+00:00",
-  "run_id": "2026-11-30T09-51-36.201184+00-00-4373f119",
+  "created_at": "2026-12-07T09:49:48.921782+00:00",
+  "run_id": "2026-12-07T09-49-48.921782+00-00-f9738eb4",
   "library": [
     {
       "pmid": "42457454",
@@ -131,7 +131,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.378939+00:00"
+          "checked_at": "2026-12-07T10:01:24.704742+00:00"
         },
         "fulltext": {
           "id": "PMID42457454",
@@ -176,7 +176,7 @@
       "related_ids": [],
       "version_check": {
         "status": "checked",
-        "checked_at": "2026-09-14T10:17:04.667905+00:00",
+        "checked_at": "2026-12-07T09:54:49.947804+00:00",
         "url": "https://api.crossref.org/works/10.1016%2Fj.eururo.2026.04.013",
         "doi": "10.1016/j.eururo.2026.04.013",
         "title": [
@@ -315,7 +315,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.379412+00:00"
+          "checked_at": "2026-12-07T10:01:24.705851+00:00"
         },
         "fulltext": {
           "id": "PMID42457456",
@@ -360,7 +360,7 @@
       "related_ids": [],
       "version_check": {
         "status": "checked",
-        "checked_at": "2026-09-14T10:17:05.813059+00:00",
+        "checked_at": "2026-12-07T09:54:50.300743+00:00",
         "url": "https://api.crossref.org/works/10.1016%2Fj.eururo.2026.04.014",
         "doi": "10.1016/j.eururo.2026.04.014",
         "title": [
@@ -501,7 +501,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.379683+00:00"
+          "checked_at": "2026-12-07T10:01:24.706514+00:00"
         },
         "fulltext": {
           "id": "PMID41421764",
@@ -554,7 +554,7 @@
       "related_ids": [],
       "version_check": {
         "status": "checked",
-        "checked_at": "2026-09-14T10:17:07.034087+00:00",
+        "checked_at": "2026-12-07T09:54:50.715560+00:00",
         "url": "https://api.crossref.org/works/10.1016%2Fj.annonc.2025.12.009",
         "doi": "10.1016/j.annonc.2025.12.009",
         "title": [
@@ -667,7 +667,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.379870+00:00"
+          "checked_at": "2026-12-07T10:01:24.707012+00:00"
         },
         "fulltext": {
           "id": "PMID40516971",
@@ -712,7 +712,7 @@
       "related_ids": [],
       "version_check": {
         "status": "checked",
-        "checked_at": "2026-09-14T10:17:07.940993+00:00",
+        "checked_at": "2026-12-07T09:54:51.005242+00:00",
         "url": "https://api.crossref.org/works/10.1016%2Fj.semradonc.2025.04.013",
         "doi": "10.1016/j.semradonc.2025.04.013",
         "title": [
@@ -842,7 +842,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.380187+00:00"
+          "checked_at": "2026-12-07T10:01:24.707843+00:00"
         },
         "fulltext": {
           "id": "PMID40940889",
@@ -894,7 +894,7 @@
       "related_ids": [],
       "version_check": {
         "status": "checked",
-        "checked_at": "2026-09-14T10:17:08.842014+00:00",
+        "checked_at": "2026-12-07T09:54:51.371133+00:00",
         "url": "https://api.crossref.org/works/10.3390%2Fcancers17172792",
         "doi": "10.3390/cancers17172792",
         "title": [
@@ -1021,7 +1021,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.380566+00:00"
+          "checked_at": "2026-12-07T10:01:24.708517+00:00"
         },
         "fulltext": {
           "id": "PMID38421252",
@@ -1193,12 +1193,12 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.380895+00:00"
+          "checked_at": "2026-12-07T10:01:24.709088+00:00"
         },
         "fulltext": {
           "id": "PMID38421243",
           "seed_id": "G007",
-          "checked_at": "2026-09-14T10:02:16.565600+00:00",
+          "checked_at": "2026-12-07T09:54:51.374289+00:00",
           "body_confirmed": false,
           "pmcid": "",
           "status": "access_restricted",
@@ -1362,17 +1362,17 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.381251+00:00"
+          "checked_at": "2026-12-07T10:01:24.709711+00:00"
         },
         "fulltext": {
           "id": "PMID37730526",
           "seed_id": "G008",
-          "checked_at": "2026-09-14T10:02:16.985907+00:00",
+          "checked_at": "2026-12-07T09:54:51.543070+00:00",
           "body_confirmed": false,
           "pmcid": "",
           "status": "publisher_page_unconfirmed",
           "identity_hint": false,
-          "page_chars": 904,
+          "page_chars": 925,
           "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
           "url": "https://doi.org/10.1016/j.euo.2023.09.002",
           "attempts": [
@@ -1522,12 +1522,12 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.381490+00:00"
+          "checked_at": "2026-12-07T10:01:24.710102+00:00"
         },
         "fulltext": {
           "id": "PMID38186065",
           "seed_id": "G009",
-          "checked_at": "2026-09-14T10:02:16.987598+00:00",
+          "checked_at": "2026-12-07T09:54:52.381469+00:00",
           "body_confirmed": false,
           "pmcid": "",
           "status": "publisher_page_unconfirmed",
@@ -1692,17 +1692,17 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.381732+00:00"
+          "checked_at": "2026-12-07T10:01:24.710502+00:00"
         },
         "fulltext": {
           "id": "PMID36372736",
           "seed_id": "G010",
-          "checked_at": "2026-09-14T10:02:16.991812+00:00",
+          "checked_at": "2026-12-07T09:54:53.590252+00:00",
           "body_confirmed": false,
           "pmcid": "",
           "status": "publisher_page_unconfirmed",
           "identity_hint": false,
-          "page_chars": 926,
+          "page_chars": 947,
           "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
           "url": "https://doi.org/10.1016/j.euo.2022.10.002",
           "attempts": [
@@ -1862,12 +1862,12 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.381933+00:00"
+          "checked_at": "2026-12-07T10:01:24.710867+00:00"
         },
         "fulltext": {
           "id": "PMID37296924",
           "seed_id": "G011",
-          "checked_at": "2026-09-14T10:02:16.992894+00:00",
+          "checked_at": "2026-12-07T09:54:54.131408+00:00",
           "body_confirmed": true,
           "pmcid": "PMC10251924",
           "status": "body_obtained",
@@ -2044,23 +2044,21 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.382263+00:00"
+          "checked_at": "2026-12-07T10:01:24.711418+00:00"
         },
         "fulltext": {
           "id": "PMID34812201",
           "seed_id": "G012",
-          "checked_at": "2026-09-14T10:02:16.999394+00:00",
+          "checked_at": "2026-12-07T09:55:21.260468+00:00",
           "body_confirmed": false,
           "pmcid": "",
-          "status": "publisher_page_unconfirmed",
-          "identity_hint": true,
-          "page_chars": 600889,
-          "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
+          "status": "access_restricted",
+          "reason": "https://doi.org/10.1097/mou.0000000000000946: HTTP Error 403: Forbidden",
           "url": "https://doi.org/10.1097/mou.0000000000000946",
           "attempts": [
             {
               "url": "https://doi.org/10.1097/mou.0000000000000946",
-              "status": "publisher_page_unconfirmed"
+              "status": "access_restricted"
             }
           ],
           "index_open_access": false
@@ -2212,12 +2210,12 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.382695+00:00"
+          "checked_at": "2026-12-07T10:01:24.712142+00:00"
         },
         "fulltext": {
           "id": "PMID35475128",
           "seed_id": "G013",
-          "checked_at": "2026-09-14T10:02:17.022676+00:00",
+          "checked_at": "2026-12-07T09:55:21.465359+00:00",
           "body_confirmed": true,
           "pmcid": "PMC8988794",
           "status": "body_obtained",
@@ -2426,24 +2424,24 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.383034+00:00"
+          "checked_at": "2026-12-07T10:01:24.712701+00:00"
         },
         "fulltext": {
           "id": "PMID32861817",
           "seed_id": "G014",
-          "checked_at": "2026-09-14T10:17:27.548613+00:00",
+          "checked_at": "2026-12-07T09:56:12.117996+00:00",
           "body_confirmed": false,
           "pmcid": "PMC7736505",
           "status": "publisher_page_unconfirmed",
           "identity_hint": false,
-          "page_chars": 926,
+          "page_chars": 936,
           "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
           "url": "https://doi.org/10.1016/j.ijrobp.2020.08.034",
           "attempts": [
             {
               "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7736505/fullTextXML",
               "status": "access_failed",
-              "error": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7736505/fullTextXML: HTTP Error 404: Not Found"
+              "error": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7736505/fullTextXML: HTTP Error 500: "
             },
             {
               "url": "https://doi.org/10.1016/j.ijrobp.2020.08.034",
@@ -2610,33 +2608,39 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.383234+00:00"
+          "checked_at": "2026-12-07T10:01:24.713034+00:00"
         },
         "fulltext": {
           "id": "PMID33914101",
           "seed_id": "G015",
-          "checked_at": "2026-09-14T10:17:28.508959+00:00",
-          "body_confirmed": true,
+          "checked_at": "2026-12-07T09:58:29.922101+00:00",
+          "body_confirmed": false,
           "pmcid": "PMC8219546",
-          "status": "body_obtained",
-          "found_ids": {
-            "pmcid": "PMC8219546",
-            "pmcaid": "8219546",
-            "pmcaiid": "8219546",
-            "pmid": "33914101",
-            "doi": "10.1007/s00066-021-01778-1"
-          },
-          "body_chars": 26019,
-          "article_title": "Radiotherapy in nodal oligorecurrent prostate cancer",
-          "version": "PMC归档全文；出版社版/作者稿需结合归档信息逐条判断",
-          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219546/fullTextXML",
+          "status": "publisher_page_unconfirmed",
+          "identity_hint": true,
+          "page_chars": 101355,
+          "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
+          "url": "https://doi.org/10.1007/s00066-021-01778-1",
           "attempts": [
             {
               "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219546/fullTextXML",
-              "status": "body_obtained"
+              "status": "access_failed",
+              "error": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219546/fullTextXML: The read operation timed out"
+            },
+            {
+              "url": "https://doi.org/10.1007/s00066-021-01778-1",
+              "status": "publisher_page_unconfirmed"
             }
           ],
-          "body_sha256": "6bda57c6bc211e202b54c5cb37095d229ff8dcbdbaaa8cd4a260cf78d9c7dce6"
+          "indexed_fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8219546/",
+          "index_open_access": true,
+          "previous_confirmed_body": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219546/fullTextXML",
+            "checked_at": "2026-09-14T10:17:28.508959+00:00",
+            "verified_at": null,
+            "body_sha256": "6bda57c6bc211e202b54c5cb37095d229ff8dcbdbaaa8cd4a260cf78d9c7dce6",
+            "version": "PMC归档全文；出版社版/作者稿需结合归档信息逐条判断"
+          }
         },
         "topic": {
           "status": "source_screened",
@@ -2771,12 +2775,12 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.383477+00:00"
+          "checked_at": "2026-12-07T10:01:24.713418+00:00"
         },
         "fulltext": {
           "id": "PMID32150055",
           "seed_id": "G016",
-          "checked_at": "2026-09-14T10:17:28.511838+00:00",
+          "checked_at": "2026-12-07T10:01:02.073555+00:00",
           "body_confirmed": true,
           "pmcid": "PMC7478562",
           "status": "body_obtained",
@@ -2959,17 +2963,17 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.383793+00:00"
+          "checked_at": "2026-12-07T10:01:24.713954+00:00"
         },
         "fulltext": {
           "id": "PMID32933887",
           "seed_id": "G017",
-          "checked_at": "2026-09-14T10:17:28.513975+00:00",
+          "checked_at": "2026-12-07T10:01:23.659372+00:00",
           "body_confirmed": false,
           "pmcid": "",
           "status": "publisher_page_unconfirmed",
           "identity_hint": false,
-          "page_chars": 938,
+          "page_chars": 959,
           "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
           "url": "https://doi.org/10.1016/j.euo.2020.08.005",
           "attempts": [
@@ -3136,17 +3140,17 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.384065+00:00"
+          "checked_at": "2026-12-07T10:01:24.714411+00:00"
         },
         "fulltext": {
           "id": "PMID31200844",
           "seed_id": "G018",
-          "checked_at": "2026-09-14T10:17:28.515800+00:00",
+          "checked_at": "2026-12-07T10:01:24.208897+00:00",
           "body_confirmed": false,
           "pmcid": "",
           "status": "publisher_page_unconfirmed",
           "identity_hint": false,
-          "page_chars": 927,
+          "page_chars": 948,
           "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
           "url": "https://doi.org/10.1016/j.euo.2019.02.001",
           "attempts": [
@@ -3302,7 +3306,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.384319+00:00"
+          "checked_at": "2026-12-07T10:01:24.714839+00:00"
         },
         "fulltext": {
           "id": "PMID40273649",
@@ -3482,7 +3486,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.384757+00:00"
+          "checked_at": "2026-12-07T10:01:24.715564+00:00"
         },
         "fulltext": {
           "id": "PMID40052287",
@@ -3665,7 +3669,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.385180+00:00"
+          "checked_at": "2026-12-07T10:01:24.716268+00:00"
         },
         "fulltext": {
           "id": "PMID41031987",
@@ -3846,7 +3850,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.385456+00:00"
+          "checked_at": "2026-12-07T10:01:24.716739+00:00"
         },
         "fulltext": {
           "id": "PMID40693104",
@@ -4026,7 +4030,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.385721+00:00"
+          "checked_at": "2026-12-07T10:01:24.717184+00:00"
         },
         "fulltext": {
           "id": "PMID37640867",
@@ -4206,7 +4210,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.385963+00:00"
+          "checked_at": "2026-12-07T10:01:24.717591+00:00"
         },
         "fulltext": {
           "id": "PMID38946076",
@@ -4389,7 +4393,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.386236+00:00"
+          "checked_at": "2026-12-07T10:01:24.718069+00:00"
         },
         "fulltext": {
           "id": "PMID38589463",
@@ -4569,7 +4573,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.386620+00:00"
+          "checked_at": "2026-12-07T10:01:24.718697+00:00"
         },
         "fulltext": {
           "id": "PMID38847441",
@@ -4741,7 +4745,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.386912+00:00"
+          "checked_at": "2026-12-07T10:01:24.719186+00:00"
         },
         "fulltext": {
           "id": "PMID37330057",
@@ -4897,7 +4901,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.387127+00:00"
+          "checked_at": "2026-12-07T10:01:24.719550+00:00"
         },
         "fulltext": {
           "id": "PMID37652494",
@@ -5066,7 +5070,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.387425+00:00"
+          "checked_at": "2026-12-07T10:01:24.720093+00:00"
         },
         "fulltext": {
           "id": "PMID37186452",
@@ -5251,7 +5255,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.387702+00:00"
+          "checked_at": "2026-12-07T10:01:24.720563+00:00"
         },
         "fulltext": {
           "id": "PMID35226380",
@@ -5428,7 +5432,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.387896+00:00"
+          "checked_at": "2026-12-07T10:01:24.720928+00:00"
         },
         "fulltext": {
           "id": "PMID35870708",
@@ -5602,7 +5606,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.388201+00:00"
+          "checked_at": "2026-12-07T10:01:24.721449+00:00"
         },
         "fulltext": {
           "id": "PMID35747822",
@@ -5784,7 +5788,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.388529+00:00"
+          "checked_at": "2026-12-07T10:01:24.722009+00:00"
         },
         "fulltext": {
           "id": "PMID32900626",
@@ -5957,7 +5961,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.388879+00:00"
+          "checked_at": "2026-12-07T10:01:24.722598+00:00"
         },
         "fulltext": {
           "id": "PMID33301015",
@@ -6136,7 +6140,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.389101+00:00"
+          "checked_at": "2026-12-07T10:01:24.723004+00:00"
         },
         "fulltext": {
           "id": "PMID29891203",
@@ -6324,7 +6328,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.389292+00:00"
+          "checked_at": "2026-12-07T10:01:24.723331+00:00"
         },
         "fulltext": {
           "id": "PMID25957435",
@@ -6483,7 +6487,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.389549+00:00"
+          "checked_at": "2026-12-07T10:01:24.723766+00:00"
         },
         "fulltext": {
           "id": "PMID24674370",
@@ -6651,7 +6655,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.389776+00:00"
+          "checked_at": "2026-12-07T10:01:24.724153+00:00"
         },
         "fulltext": {
           "id": "PMID15681524",
@@ -6812,7 +6816,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.390014+00:00"
+          "checked_at": "2026-12-07T10:01:24.724550+00:00"
         },
         "fulltext": {
           "id": "PMID15356680",
@@ -6970,7 +6974,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.390273+00:00"
+          "checked_at": "2026-12-07T10:01:24.724994+00:00"
         },
         "fulltext": {
           "id": "PMID11444402",
@@ -7127,7 +7131,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.390488+00:00"
+          "checked_at": "2026-12-07T10:01:24.725340+00:00"
         },
         "fulltext": {
           "id": "PMID11489709",
@@ -7296,7 +7300,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.390729+00:00"
+          "checked_at": "2026-12-07T10:01:24.725752+00:00"
         },
         "fulltext": {
           "id": "PMID9336149",
@@ -7470,7 +7474,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.390935+00:00"
+          "checked_at": "2026-12-07T10:01:24.726103+00:00"
         },
         "fulltext": {
           "id": "PMID7527796",
@@ -7633,7 +7637,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.391124+00:00"
+          "checked_at": "2026-12-07T10:01:24.726487+00:00"
         },
         "fulltext": {
           "id": "PMID7542824",
@@ -7781,7 +7785,7 @@
             "Crossref",
             "出版社PDF"
           ],
-          "checked_at": "2026-11-30T09:54:44.391180+00:00"
+          "checked_at": "2026-12-07T10:01:24.726576+00:00"
         },
         "fulltext": {
           "id": "DOI07e046102f40f016",
@@ -7951,7 +7955,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.391472+00:00"
+          "checked_at": "2026-12-07T10:01:24.726929+00:00"
         },
         "fulltext": {
           "id": "PMID42362416",
@@ -8124,7 +8128,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.391722+00:00"
+          "checked_at": "2026-12-07T10:01:24.727328+00:00"
         },
         "fulltext": {
           "id": "PMID42005712",
@@ -8306,7 +8310,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.391992+00:00"
+          "checked_at": "2026-12-07T10:01:24.727786+00:00"
         },
         "fulltext": {
           "id": "PMID39733964",
@@ -8502,7 +8506,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.392493+00:00"
+          "checked_at": "2026-12-07T10:01:24.728603+00:00"
         },
         "fulltext": {
           "id": "PMID39929079",
@@ -8672,7 +8676,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.392754+00:00"
+          "checked_at": "2026-12-07T10:01:24.729028+00:00"
         },
         "fulltext": {
           "id": "PMID40883115",
@@ -8841,7 +8845,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.393027+00:00"
+          "checked_at": "2026-12-07T10:01:24.729482+00:00"
         },
         "fulltext": {
           "id": "PMID36434164",
@@ -9005,7 +9009,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.393240+00:00"
+          "checked_at": "2026-12-07T10:01:24.729863+00:00"
         },
         "fulltext": {
           "id": "PMID36308526",
@@ -9173,7 +9177,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.393557+00:00"
+          "checked_at": "2026-12-07T10:01:24.730375+00:00"
         },
         "fulltext": {
           "id": "PMID35304077",
@@ -9370,7 +9374,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.393926+00:00"
+          "checked_at": "2026-12-07T10:01:24.731007+00:00"
         },
         "fulltext": {
           "id": "PMID35485635",
@@ -9555,7 +9559,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.394160+00:00"
+          "checked_at": "2026-12-07T10:01:24.731398+00:00"
         },
         "fulltext": {
           "id": "PMID35290082",
@@ -9738,7 +9742,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.394460+00:00"
+          "checked_at": "2026-12-07T10:01:24.731889+00:00"
         },
         "fulltext": {
           "id": "PMID31653565",
@@ -9915,7 +9919,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.394691+00:00"
+          "checked_at": "2026-12-07T10:01:24.732264+00:00"
         },
         "fulltext": {
           "id": "PMID29720348",
@@ -10112,7 +10116,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.395050+00:00"
+          "checked_at": "2026-12-07T10:01:24.732858+00:00"
         },
         "fulltext": {
           "id": "PMID29042125",
@@ -10304,7 +10308,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.395275+00:00"
+          "checked_at": "2026-12-07T10:01:24.733230+00:00"
         },
         "fulltext": {
           "id": "PMID27859018",
@@ -10466,7 +10470,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.395645+00:00"
+          "checked_at": "2026-12-07T10:01:24.733825+00:00"
         },
         "fulltext": {
           "id": "PMID29299174",
@@ -10640,7 +10644,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.396007+00:00"
+          "checked_at": "2026-12-07T10:01:24.734416+00:00"
         },
         "fulltext": {
           "id": "PMID27743493",
@@ -10841,7 +10845,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.396244+00:00"
+          "checked_at": "2026-12-07T10:01:24.734825+00:00"
         },
         "fulltext": {
           "id": "PMID25245445",
@@ -11026,7 +11030,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.396599+00:00"
+          "checked_at": "2026-12-07T10:01:24.735394+00:00"
         },
         "fulltext": {
           "id": "PMID21354694",
@@ -11204,7 +11208,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.396950+00:00"
+          "checked_at": "2026-12-07T10:01:24.735980+00:00"
         },
         "fulltext": {
           "id": "PMID19211184",
@@ -11395,7 +11399,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.397365+00:00"
+          "checked_at": "2026-12-07T10:01:24.736687+00:00"
         },
         "fulltext": {
           "id": "PMID41864432",
@@ -11581,7 +11585,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.397703+00:00"
+          "checked_at": "2026-12-07T10:01:24.737245+00:00"
         },
         "fulltext": {
           "id": "PMID42140755",
@@ -11750,7 +11754,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.397967+00:00"
+          "checked_at": "2026-12-07T10:01:24.737696+00:00"
         },
         "fulltext": {
           "id": "PMID42691517",
@@ -11924,7 +11928,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.398251+00:00"
+          "checked_at": "2026-12-07T10:01:24.738157+00:00"
         },
         "fulltext": {
           "id": "PMID41825803",
@@ -12104,7 +12108,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.398555+00:00"
+          "checked_at": "2026-12-07T10:01:24.738637+00:00"
         },
         "fulltext": {
           "id": "PMID42693211",
@@ -12304,7 +12308,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.399074+00:00"
+          "checked_at": "2026-12-07T10:01:24.739511+00:00"
         },
         "fulltext": {
           "id": "PMID41565552",
@@ -12474,7 +12478,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.399329+00:00"
+          "checked_at": "2026-12-07T10:01:24.739953+00:00"
         },
         "fulltext": {
           "id": "PMID39676999",
@@ -12647,7 +12651,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.399527+00:00"
+          "checked_at": "2026-12-07T10:01:24.740283+00:00"
         },
         "fulltext": {
           "id": "PMID40654037",
@@ -12866,7 +12870,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.399992+00:00"
+          "checked_at": "2026-12-07T10:01:24.741065+00:00"
         },
         "fulltext": {
           "id": "PMID40339593",
@@ -13052,7 +13056,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.400348+00:00"
+          "checked_at": "2026-12-07T10:01:24.741644+00:00"
         },
         "fulltext": {
           "id": "PMID38490854",
@@ -13225,7 +13229,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.400560+00:00"
+          "checked_at": "2026-12-07T10:01:24.742004+00:00"
         },
         "fulltext": {
           "id": "PMID40991040",
@@ -13409,7 +13413,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.400923+00:00"
+          "checked_at": "2026-12-07T10:01:24.742590+00:00"
         },
         "fulltext": {
           "id": "PMID41472927",
@@ -13592,7 +13596,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.401206+00:00"
+          "checked_at": "2026-12-07T10:01:24.743067+00:00"
         },
         "fulltext": {
           "id": "PMID37863242",
@@ -13766,7 +13770,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.401528+00:00"
+          "checked_at": "2026-12-07T10:01:24.743579+00:00"
         },
         "fulltext": {
           "id": "PMID37747578",
@@ -13942,7 +13946,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.401763+00:00"
+          "checked_at": "2026-12-07T10:01:24.743985+00:00"
         },
         "fulltext": {
           "id": "PMID39525616",
@@ -14121,7 +14125,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.401997+00:00"
+          "checked_at": "2026-12-07T10:01:24.744381+00:00"
         },
         "fulltext": {
           "id": "PMID39484030",
@@ -14331,7 +14335,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.402364+00:00"
+          "checked_at": "2026-12-07T10:01:24.744992+00:00"
         },
         "fulltext": {
           "id": "PMID37821242",
@@ -14510,7 +14514,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.402597+00:00"
+          "checked_at": "2026-12-07T10:01:24.745385+00:00"
         },
         "fulltext": {
           "id": "PMID38893002",
@@ -14712,7 +14716,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.403044+00:00"
+          "checked_at": "2026-12-07T10:01:24.746134+00:00"
         },
         "fulltext": {
           "id": "PMID38940843",
@@ -14891,7 +14895,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.403414+00:00"
+          "checked_at": "2026-12-07T10:01:24.746737+00:00"
         },
         "fulltext": {
           "id": "PMID39326304",
@@ -15077,7 +15081,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.403720+00:00"
+          "checked_at": "2026-12-07T10:01:24.747245+00:00"
         },
         "fulltext": {
           "id": "PMID37597125",
@@ -15245,7 +15249,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.403993+00:00"
+          "checked_at": "2026-12-07T10:01:24.747714+00:00"
         },
         "fulltext": {
           "id": "PMID38384065",
@@ -15413,7 +15417,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.404206+00:00"
+          "checked_at": "2026-12-07T10:01:24.748077+00:00"
         },
         "fulltext": {
           "id": "PMID37395949",
@@ -15584,7 +15588,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.404563+00:00"
+          "checked_at": "2026-12-07T10:01:24.748663+00:00"
         },
         "fulltext": {
           "id": "PMID34757443",
@@ -15779,7 +15783,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.404932+00:00"
+          "checked_at": "2026-12-07T10:01:24.749297+00:00"
         },
         "fulltext": {
           "id": "PMID34598843",
@@ -15953,7 +15957,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.405070+00:00"
+          "checked_at": "2026-12-07T10:01:24.749527+00:00"
         },
         "fulltext": {
           "id": "PMID35671868",
@@ -16132,7 +16136,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.405327+00:00"
+          "checked_at": "2026-12-07T10:01:24.749963+00:00"
         },
         "fulltext": {
           "id": "PMID34628521",
@@ -16317,7 +16321,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.405570+00:00"
+          "checked_at": "2026-12-07T10:01:24.750373+00:00"
         },
         "fulltext": {
           "id": "PMID35980556",
@@ -16518,7 +16522,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.405939+00:00"
+          "checked_at": "2026-12-07T10:01:24.751009+00:00"
         },
         "fulltext": {
           "id": "PMID34247896",
@@ -16696,7 +16700,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.406141+00:00"
+          "checked_at": "2026-12-07T10:01:24.751352+00:00"
         },
         "fulltext": {
           "id": "PMID32536241",
@@ -16867,7 +16871,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.406364+00:00"
+          "checked_at": "2026-12-07T10:01:24.751728+00:00"
         },
         "fulltext": {
           "id": "PMID32418156",
@@ -17039,7 +17043,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.406656+00:00"
+          "checked_at": "2026-12-07T10:01:24.752220+00:00"
         },
         "fulltext": {
           "id": "PMID32211942",
@@ -17270,7 +17274,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.407142+00:00"
+          "checked_at": "2026-12-07T10:01:24.753132+00:00"
         },
         "fulltext": {
           "id": "PMID31331782",
@@ -17441,7 +17445,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.407424+00:00"
+          "checked_at": "2026-12-07T10:01:24.753598+00:00"
         },
         "fulltext": {
           "id": "PMID30267117",
@@ -17615,7 +17619,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.410146+00:00"
+          "checked_at": "2026-12-07T10:01:24.754137+00:00"
         },
         "fulltext": {
           "id": "PMID31500621",
@@ -17801,7 +17805,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.410582+00:00"
+          "checked_at": "2026-12-07T10:01:24.754806+00:00"
         },
         "fulltext": {
           "id": "PMID29530632",
@@ -17990,7 +17994,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.410936+00:00"
+          "checked_at": "2026-12-07T10:01:24.755410+00:00"
         },
         "fulltext": {
           "id": "PMID30557672",
@@ -18161,7 +18165,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.411213+00:00"
+          "checked_at": "2026-12-07T10:01:24.755904+00:00"
         },
         "fulltext": {
           "id": "PMID27233779",
@@ -18346,7 +18350,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.411580+00:00"
+          "checked_at": "2026-12-07T10:01:24.756526+00:00"
         },
         "fulltext": {
           "id": "PMID28185875",
@@ -18526,7 +18530,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.411821+00:00"
+          "checked_at": "2026-12-07T10:01:24.756973+00:00"
         },
         "fulltext": {
           "id": "PMID27133946",
@@ -18698,7 +18702,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.412029+00:00"
+          "checked_at": "2026-12-07T10:01:24.757347+00:00"
         },
         "fulltext": {
           "id": "PMID25342516",
@@ -18865,7 +18869,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.412289+00:00"
+          "checked_at": "2026-12-07T10:01:24.757802+00:00"
         },
         "fulltext": {
           "id": "PMID25604915",
@@ -19025,7 +19029,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.412553+00:00"
+          "checked_at": "2026-12-07T10:01:24.758221+00:00"
         },
         "fulltext": {
           "id": "PMID21528664",
@@ -19210,7 +19214,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.413046+00:00"
+          "checked_at": "2026-12-07T10:01:24.759057+00:00"
         },
         "fulltext": {
           "id": "PMID42081701",
@@ -19393,7 +19397,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.413446+00:00"
+          "checked_at": "2026-12-07T10:01:24.759718+00:00"
         },
         "fulltext": {
           "id": "PMID42519375",
@@ -19579,7 +19583,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.413717+00:00"
+          "checked_at": "2026-12-07T10:01:24.760178+00:00"
         },
         "fulltext": {
           "id": "PMID42201380",
@@ -19774,7 +19778,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.414205+00:00"
+          "checked_at": "2026-12-07T10:01:24.761008+00:00"
         },
         "fulltext": {
           "id": "PMID40882818",
@@ -19940,7 +19944,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.414502+00:00"
+          "checked_at": "2026-12-07T10:01:24.761497+00:00"
         },
         "fulltext": {
           "id": "PMID39075567",
@@ -20124,7 +20128,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.414820+00:00"
+          "checked_at": "2026-12-07T10:01:24.762056+00:00"
         },
         "fulltext": {
           "id": "PMID36154809",
@@ -20301,7 +20305,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.415074+00:00"
+          "checked_at": "2026-12-07T10:01:24.762491+00:00"
         },
         "fulltext": {
           "id": "PMID36536528",
@@ -20487,7 +20491,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.415315+00:00"
+          "checked_at": "2026-12-07T10:01:24.762912+00:00"
         },
         "fulltext": {
           "id": "PMID37201758",
@@ -20663,7 +20667,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.415679+00:00"
+          "checked_at": "2026-12-07T10:01:24.763513+00:00"
         },
         "fulltext": {
           "id": "PMID36732055",
@@ -20829,7 +20833,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.416094+00:00"
+          "checked_at": "2026-12-07T10:01:24.764220+00:00"
         },
         "fulltext": {
           "id": "PMID36280446",
@@ -20999,7 +21003,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.416430+00:00"
+          "checked_at": "2026-12-07T10:01:24.764802+00:00"
         },
         "fulltext": {
           "id": "PMID35521072",
@@ -21180,7 +21184,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.416740+00:00"
+          "checked_at": "2026-12-07T10:01:24.765327+00:00"
         },
         "fulltext": {
           "id": "PMID34359768",
@@ -21355,7 +21359,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.417026+00:00"
+          "checked_at": "2026-12-07T10:01:24.765813+00:00"
         },
         "fulltext": {
           "id": "PMID34148727",
@@ -21527,7 +21531,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.417211+00:00"
+          "checked_at": "2026-12-07T10:01:24.766144+00:00"
         },
         "fulltext": {
           "id": "PMID33214044",
@@ -21698,7 +21702,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.417511+00:00"
+          "checked_at": "2026-12-07T10:01:24.766633+00:00"
         },
         "fulltext": {
           "id": "PMID33489887",
@@ -21883,7 +21887,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.417893+00:00"
+          "checked_at": "2026-12-07T10:01:24.767281+00:00"
         },
         "fulltext": {
           "id": "PMID32624405",
@@ -22048,7 +22052,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.418102+00:00"
+          "checked_at": "2026-12-07T10:01:24.767630+00:00"
         },
         "fulltext": {
           "id": "PMID32154392",
@@ -22238,7 +22242,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.418355+00:00"
+          "checked_at": "2026-12-07T10:01:24.768060+00:00"
         },
         "fulltext": {
           "id": "PMID32750234",
@@ -22412,7 +22416,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.418550+00:00"
+          "checked_at": "2026-12-07T10:01:24.768392+00:00"
         },
         "fulltext": {
           "id": "PMID30718087",
@@ -22581,7 +22585,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.418794+00:00"
+          "checked_at": "2026-12-07T10:01:24.768815+00:00"
         },
         "fulltext": {
           "id": "PMID24252686",
@@ -22758,7 +22762,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.419011+00:00"
+          "checked_at": "2026-12-07T10:01:24.769186+00:00"
         },
         "fulltext": {
           "id": "PMID21075555",
@@ -22946,7 +22950,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.419268+00:00"
+          "checked_at": "2026-12-07T10:01:24.769631+00:00"
         },
         "fulltext": {
           "id": "PMID42276876",
@@ -23133,7 +23137,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.419647+00:00"
+          "checked_at": "2026-12-07T10:01:24.770279+00:00"
         },
         "fulltext": {
           "id": "PMID39725427",
@@ -23316,7 +23320,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.419977+00:00"
+          "checked_at": "2026-12-07T10:01:24.770845+00:00"
         },
         "fulltext": {
           "id": "PMID36959540",
@@ -23508,7 +23512,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.420339+00:00"
+          "checked_at": "2026-12-07T10:01:24.771442+00:00"
         },
         "fulltext": {
           "id": "PMID32114475",
@@ -23702,7 +23706,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.420664+00:00"
+          "checked_at": "2026-12-07T10:01:24.771998+00:00"
         },
         "fulltext": {
           "id": "PMID30545809",
@@ -23902,7 +23906,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.421031+00:00"
+          "checked_at": "2026-12-07T10:01:24.772619+00:00"
         },
         "fulltext": {
           "id": "PMID41438100",
@@ -24094,7 +24098,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.421383+00:00"
+          "checked_at": "2026-12-07T10:01:24.773228+00:00"
         },
         "fulltext": {
           "id": "PMID42177994",
@@ -24275,7 +24279,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.421793+00:00"
+          "checked_at": "2026-12-07T10:01:24.773921+00:00"
         },
         "fulltext": {
           "id": "PMID41672869",
@@ -24461,7 +24465,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.422197+00:00"
+          "checked_at": "2026-12-07T10:01:24.774604+00:00"
         },
         "fulltext": {
           "id": "PMID40049196",
@@ -24661,7 +24665,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.422624+00:00"
+          "checked_at": "2026-12-07T10:01:24.775319+00:00"
         },
         "fulltext": {
           "id": "PMID40750497",
@@ -24842,7 +24846,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.422883+00:00"
+          "checked_at": "2026-12-07T10:01:24.775769+00:00"
         },
         "fulltext": {
           "id": "PMID40446641",
@@ -24968,7 +24972,7 @@
         "entrez": "2024-5-19",
         "pmc-release": "2024-8-22"
       },
-      "revision_date": "2026-05-18",
+      "revision_date": "2026-12-05",
       "doi": "10.1016/s0140-6736(24)00549-x",
       "pmcid": "PMC7616389",
       "types": [
@@ -24983,6 +24987,12 @@
           "type": "CommentIn",
           "pmid": "38763152",
           "citation": "Lancet. 2024 Jun 1;403(10442):2353-2355. doi: 10.1016/S0140-6736(24)00802-X.",
+          "note": ""
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "38816606",
+          "citation": "Nat Rev Clin Oncol. 2024 Aug;21(8):565. doi: 10.1038/s41571-024-00912-z.",
           "note": ""
         }
       ],
@@ -25055,7 +25065,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.423444+00:00"
+          "checked_at": "2026-12-07T10:01:24.776709+00:00"
         },
         "fulltext": {
           "id": "PMID38763153",
@@ -25271,7 +25281,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.423879+00:00"
+          "checked_at": "2026-12-07T10:01:24.777442+00:00"
         },
         "fulltext": {
           "id": "PMID37022702",
@@ -25496,7 +25506,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.424602+00:00"
+          "checked_at": "2026-12-07T10:01:24.778656+00:00"
         },
         "fulltext": {
           "id": "PMID34953525",
@@ -25722,7 +25732,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.425066+00:00"
+          "checked_at": "2026-12-07T10:01:24.779454+00:00"
         },
         "fulltext": {
           "id": "PMID36001857",
@@ -25904,7 +25914,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.425440+00:00"
+          "checked_at": "2026-12-07T10:01:24.780085+00:00"
         },
         "fulltext": {
           "id": "PMID34494172",
@@ -26145,7 +26155,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.425823+00:00"
+          "checked_at": "2026-12-07T10:01:24.780748+00:00"
         },
         "fulltext": {
           "id": "PMID32215577",
@@ -26394,7 +26404,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.426166+00:00"
+          "checked_at": "2026-12-07T10:01:24.781330+00:00"
         },
         "fulltext": {
           "id": "PMID29240541",
@@ -26562,7 +26572,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.426419+00:00"
+          "checked_at": "2026-12-07T10:01:24.781750+00:00"
         },
         "fulltext": {
           "id": "PMID28101585",
@@ -26768,7 +26778,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.426839+00:00"
+          "checked_at": "2026-12-07T10:01:24.782385+00:00"
         },
         "fulltext": {
           "id": "PMID26606329",
@@ -26943,7 +26953,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.427237+00:00"
+          "checked_at": "2026-12-07T10:01:24.783049+00:00"
         },
         "fulltext": {
           "id": "PMID27598803",
@@ -27111,7 +27121,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.427494+00:00"
+          "checked_at": "2026-12-07T10:01:24.783452+00:00"
         },
         "fulltext": {
           "id": "PMID24661660",
@@ -27263,7 +27273,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.427744+00:00"
+          "checked_at": "2026-12-07T10:01:24.783964+00:00"
         },
         "fulltext": {
           "id": "PMID18544987",
@@ -27440,7 +27450,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.428039+00:00"
+          "checked_at": "2026-12-07T10:01:24.784431+00:00"
         },
         "fulltext": {
           "id": "PMID42028344",
@@ -27637,7 +27647,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.428432+00:00"
+          "checked_at": "2026-12-07T10:01:24.784966+00:00"
         },
         "fulltext": {
           "id": "PMID40114834",
@@ -27807,7 +27817,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.428626+00:00"
+          "checked_at": "2026-12-07T10:01:24.785293+00:00"
         },
         "fulltext": {
           "id": "PMID40581618",
@@ -27982,7 +27992,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.428887+00:00"
+          "checked_at": "2026-12-07T10:01:24.785771+00:00"
         },
         "fulltext": {
           "id": "PMID39895963",
@@ -28160,7 +28170,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.429190+00:00"
+          "checked_at": "2026-12-07T10:01:24.786291+00:00"
         },
         "fulltext": {
           "id": "PMID36483057",
@@ -28345,7 +28355,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.429452+00:00"
+          "checked_at": "2026-12-07T10:01:24.786732+00:00"
         },
         "fulltext": {
           "id": "PMID36605290",
@@ -28520,7 +28530,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.429664+00:00"
+          "checked_at": "2026-12-07T10:01:24.787091+00:00"
         },
         "fulltext": {
           "id": "PMID37035766",
@@ -28707,7 +28717,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.429966+00:00"
+          "checked_at": "2026-12-07T10:01:24.787608+00:00"
         },
         "fulltext": {
           "id": "PMID37629732",
@@ -28890,7 +28900,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.430214+00:00"
+          "checked_at": "2026-12-07T10:01:24.788045+00:00"
         },
         "fulltext": {
           "id": "PMID38047214",
@@ -29101,7 +29111,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.430526+00:00"
+          "checked_at": "2026-12-07T10:01:24.788566+00:00"
         },
         "fulltext": {
           "id": "PMID35476942",
@@ -29275,7 +29285,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.430832+00:00"
+          "checked_at": "2026-12-07T10:01:24.789095+00:00"
         },
         "fulltext": {
           "id": "PMID35954430",
@@ -29463,7 +29473,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.431131+00:00"
+          "checked_at": "2026-12-07T10:01:24.789621+00:00"
         },
         "fulltext": {
           "id": "PMID32451312",
@@ -29664,7 +29674,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.431450+00:00"
+          "checked_at": "2026-12-07T10:01:24.790172+00:00"
         },
         "fulltext": {
           "id": "PMID33386290",
@@ -29833,7 +29843,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.431663+00:00"
+          "checked_at": "2026-12-07T10:01:24.790533+00:00"
         },
         "fulltext": {
           "id": "PMID34323648",
@@ -30004,7 +30014,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.431992+00:00"
+          "checked_at": "2026-12-07T10:01:24.791102+00:00"
         },
         "fulltext": {
           "id": "PMID34651242",
@@ -30197,7 +30207,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.432332+00:00"
+          "checked_at": "2026-12-07T10:01:24.791666+00:00"
         },
         "fulltext": {
           "id": "PMID32398040",
@@ -30375,7 +30385,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.432681+00:00"
+          "checked_at": "2026-12-07T10:01:24.792257+00:00"
         },
         "fulltext": {
           "id": "PMID32583860",
@@ -30555,7 +30565,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.432964+00:00"
+          "checked_at": "2026-12-07T10:01:24.792739+00:00"
         },
         "fulltext": {
           "id": "PMID29626845",
@@ -30595,7 +30605,20 @@
         "obsidian": null
       },
       "manual_annotations": {},
-      "related_ids": []
+      "related_ids": [],
+      "version_check": {
+        "status": "checked",
+        "checked_at": "2026-12-07T09:54:47.191326+00:00",
+        "url": "https://api.crossref.org/works/10.1111%2Fbju.14241",
+        "doi": "10.1111/bju.14241",
+        "title": [
+          "Adjuvant radiation with androgen‐deprivation therapy for men with lymph node metastases after radical prostatectomy: identifying men who benefit"
+        ],
+        "type": "journal-article",
+        "relations": {},
+        "updates": [],
+        "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+      }
     },
     {
       "pmid": "30503072",
@@ -30717,7 +30740,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.433262+00:00"
+          "checked_at": "2026-12-07T10:01:24.793231+00:00"
         },
         "fulltext": {
           "id": "PMID30503072",
@@ -30759,7 +30782,20 @@
         "obsidian": null
       },
       "manual_annotations": {},
-      "related_ids": []
+      "related_ids": [],
+      "version_check": {
+        "status": "checked",
+        "checked_at": "2026-12-07T09:54:47.580030+00:00",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.eururo.2018.10.044",
+        "doi": "10.1016/j.eururo.2018.10.044",
+        "title": [
+          "Nodal Oligorecurrent Prostate Cancer: Anatomic Pattern of Possible Treatment Failure in Relation to Elective Surgical and Radiotherapy Treatment Templates"
+        ],
+        "type": "journal-article",
+        "relations": {},
+        "updates": [],
+        "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+      }
     },
     {
       "pmid": "31177044",
@@ -30876,7 +30912,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.433540+00:00"
+          "checked_at": "2026-12-07T10:01:24.793686+00:00"
         },
         "fulltext": {
           "id": "PMID31177044",
@@ -30918,7 +30954,20 @@
         "obsidian": null
       },
       "manual_annotations": {},
-      "related_ids": []
+      "related_ids": [],
+      "version_check": {
+        "status": "checked",
+        "checked_at": "2026-12-07T09:54:48.041142+00:00",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.radonc.2019.05.016",
+        "doi": "10.1016/j.radonc.2019.05.016",
+        "title": [
+          "Radiotherapy for node-positive prostate cancer: 2019 Recommendations of the Australian and New Zealand Radiation Oncology Genito-Urinary group"
+        ],
+        "type": "journal-article",
+        "relations": {},
+        "updates": [],
+        "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+      }
     },
     {
       "pmid": "31673659",
@@ -31042,7 +31091,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.433997+00:00"
+          "checked_at": "2026-12-07T10:01:24.794441+00:00"
         },
         "fulltext": {
           "id": "PMID31673659",
@@ -31091,7 +31140,20 @@
         "obsidian": null
       },
       "manual_annotations": {},
-      "related_ids": []
+      "related_ids": [],
+      "version_check": {
+        "status": "checked",
+        "checked_at": "2026-12-07T09:54:48.377222+00:00",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.adro.2019.06.006",
+        "doi": "10.1016/j.adro.2019.06.006",
+        "title": [
+          "11C-Choline PET Guided Salvage Radiation Therapy for Isolated Pelvic and Paraortic Nodal Recurrence of Prostate Cancer After Radical Prostatectomy: Rationale and Early Genitourinary or Gastrointestinal Toxicities"
+        ],
+        "type": "journal-article",
+        "relations": {},
+        "updates": [],
+        "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+      }
     },
     {
       "pmid": "29315174",
@@ -31200,7 +31262,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.434179+00:00"
+          "checked_at": "2026-12-07T10:01:24.794763+00:00"
         },
         "fulltext": {
           "id": "PMID29315174",
@@ -31240,7 +31302,20 @@
         "obsidian": null
       },
       "manual_annotations": {},
-      "related_ids": []
+      "related_ids": [],
+      "version_check": {
+        "status": "checked",
+        "checked_at": "2026-12-07T09:54:48.649314+00:00",
+        "url": "https://api.crossref.org/works/10.1097%2Fcoc.0000000000000419",
+        "doi": "10.1097/coc.0000000000000419",
+        "title": [
+          "Oligorecurrent Nodal Prostate Cancer"
+        ],
+        "type": "journal-article",
+        "relations": {},
+        "updates": [],
+        "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+      }
     },
     {
       "pmid": "26895459",
@@ -31351,7 +31426,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.434414+00:00"
+          "checked_at": "2026-12-07T10:01:24.795146+00:00"
         },
         "fulltext": {
           "id": "PMID26895459",
@@ -31393,7 +31468,20 @@
         "obsidian": null
       },
       "manual_annotations": {},
-      "related_ids": []
+      "related_ids": [],
+      "version_check": {
+        "status": "checked",
+        "checked_at": "2026-12-07T09:54:49.109364+00:00",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.advms.2016.01.003",
+        "doi": "10.1016/j.advms.2016.01.003",
+        "title": [
+          "PET/CT and MRI directed extended salvage radiotherapy in recurrent prostate cancer with lymph node metastases"
+        ],
+        "type": "journal-article",
+        "relations": {},
+        "updates": [],
+        "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+      }
     },
     {
       "pmid": "25326142",
@@ -31511,7 +31599,7 @@
             "PubMed",
             "Europe PMC（共享MEDLINE）"
           ],
-          "checked_at": "2026-11-30T09:54:44.434702+00:00"
+          "checked_at": "2026-12-07T10:01:24.795642+00:00"
         },
         "fulltext": {
           "id": "PMID25326142",
@@ -31553,7 +31641,21 @@
         "obsidian": null
       },
       "manual_annotations": {},
-      "related_ids": []
+      "related_ids": [],
+      "version_check": {
+        "status": "checked",
+        "checked_at": "2026-12-07T09:54:49.483803+00:00",
+        "url": "https://api.crossref.org/works/10.1007%2Fs00066-014-0763-5",
+        "doi": "10.1007/s00066-014-0763-5",
+        "title": [
+          "Adjuvant radiotherapy after salvage lymph node dissection because of nodal relapse of prostate cancer versus salvage lymph node dissection only",
+          "Adjuvante Strahlentherapie nach Salvage-Lymphadenektomie beim nodalen Prostatakarzinomrezidiv im Vergleich zur alleinigen Salvage-Lymphadenektomie"
+        ],
+        "type": "journal-article",
+        "relations": {},
+        "updates": [],
+        "note": "仅记录Crossref已登记关系；空关系不能证明没有更正、撤稿或后续版本"
+      }
     }
   ],
   "registry": [
@@ -75396,7 +75498,7 @@
         "entrez": "2024-5-19",
         "pmc-release": "2024-8-22"
       },
-      "revision_date": "2026-05-18",
+      "revision_date": "2026-12-05",
       "doi": "10.1016/s0140-6736(24)00549-x",
       "pmcid": "PMC7616389",
       "types": [
@@ -75411,6 +75513,12 @@
           "type": "CommentIn",
           "pmid": "38763152",
           "citation": "Lancet. 2024 Jun 1;403(10442):2353-2355. doi: 10.1016/S0140-6736(24)00802-X.",
+          "note": ""
+        },
+        {
+          "type": "CommentIn",
+          "pmid": "38816606",
+          "citation": "Nat Rev Clin Oncol. 2024 Aug;21(8):565. doi: 10.1038/s41571-024-00912-z.",
           "note": ""
         }
       ],
@@ -86521,7 +86629,7 @@
     },
     {
       "pmid": "43033911",
-      "title": "PREDICT: a clinical tool to decide when to include the pelvis in prostate cancer radiotherapy. Development and multicohort external validation.",
+      "title": "PREDICT: A Clinical Tool to Decide When to Include the Pelvis in Prostate Cancer Radiation Therapy. Development and Multicohort External Validation.",
       "authors": [
         "Rosich A",
         "Cuervo B",
@@ -86551,11 +86659,11 @@
         "received": "2026-10-6",
         "revised": "2026-10-30",
         "accepted": "2026-11-3",
-        "medline": "2026-11-15",
         "pubmed": "2026-11-15",
+        "medline": "2026-11-15",
         "entrez": "2026-11-14"
       },
-      "revision_date": "2026-11-14",
+      "revision_date": "2026-11-30",
       "doi": "10.1016/j.prro.2026.11.002",
       "pmcid": "",
       "types": [
@@ -86571,7 +86679,7 @@
         "PubMed"
       ],
       "first_discovered": "2026-11-16T07:58:13.934511+00:00",
-      "abstract_sha256": "796b5a2d09116907988354732c8aa813fe2caa845bad04cf8c82432296be35fc",
+      "abstract_sha256": "9603b173102a4ff02dcad0ea94c509ecd5f18951858e24444aee93c27556b553",
       "screening": "pending",
       "screening_reason": "交集检索命中，尚不能凭词语确定实际人群/干预"
     },
@@ -86664,7 +86772,7 @@
         "entrez": "2026-11-29",
         "pmc-release": "2026-10-13"
       },
-      "revision_date": "2026-11-29",
+      "revision_date": "2026-11-30",
       "doi": "10.1016/j.adro.2026.102234",
       "pmcid": "PMC13815481",
       "types": [
@@ -86681,6 +86789,237 @@
       ],
       "first_discovered": "2026-11-30T09:51:36.201184+00:00",
       "abstract_sha256": "7484c23545d7c4f5d3c16cec3f77ff5f8fc9feb869ef2b12309ebb5e39caf82a",
+      "screening": "pending_priority",
+      "screening_reason": "身份题录及主题词规则通过；实际人群、内容尚待逐篇精读"
+    },
+    {
+      "pmid": "43111500",
+      "title": "Stereotactic body radiotherapy in prostate cancer: integrating local therapy into precision oncology across the disease continuum.",
+      "authors": [
+        "Romero Zoghbi SE",
+        "López Campos F",
+        "Ferrario F",
+        "Subiela JD",
+        "Zaragoza Cocero L",
+        "Navarro Domènech I",
+        "Guardia G",
+        "Gaztañaga M",
+        "Gomis Sellès E",
+        "Laria C",
+        "Agudelo V",
+        "Martínez-Corral R",
+        "Francolini G",
+        "Arcangeli S",
+        "Le Guevelou J",
+        "Marvaso G",
+        "Jereczek-Fossa BA",
+        "Sanz-Rosa D",
+        "Couñago F"
+      ],
+      "journal": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico",
+      "journal_abbr": "Clin Transl Oncol",
+      "year": "2026",
+      "publication_date_parts": {
+        "Year": "2026",
+        "Month": "Nov",
+        "Day": "30"
+      },
+      "online_date_parts": [
+        {
+          "Year": "2026",
+          "Month": "11",
+          "Day": "30"
+        }
+      ],
+      "dates": {
+        "received": "2026-8-30",
+        "accepted": "2026-10-27",
+        "medline": "2026-11-30",
+        "pubmed": "2026-11-30",
+        "entrez": "2026-11-30"
+      },
+      "revision_date": "2026-11-30",
+      "doi": "10.1007/s12094-026-04606-z",
+      "pmcid": "",
+      "types": [
+        "Journal Article",
+        "Review"
+      ],
+      "corrections": [],
+      "volume": "",
+      "issue": "",
+      "pages": "10.1007/s12094-026-04606-z",
+      "id": "PMID43111500",
+      "sources": [
+        "Europe PMC",
+        "PubMed"
+      ],
+      "first_discovered": "2026-12-07T09:49:48.921782+00:00",
+      "abstract_sha256": "63d56ea0b074be946116549327e105d152d470fac8180f9d1021942c063d99e7",
+      "screening": "pending",
+      "screening_reason": "交集检索命中，尚不能凭词语确定实际人群/干预"
+    },
+    {
+      "pmid": "43112873",
+      "title": "Integration of prostate-specific membrane antigen PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM evidence-informed Delphi consensus.",
+      "authors": [
+        "Zamboglou C",
+        "Miszczyk M",
+        "Hölscher T",
+        "Christoforou A",
+        "Draulans C",
+        "Schmidt-Hegemann NS",
+        "Herrmann K",
+        "Calais J",
+        "Guckenberger M",
+        "Hofman MS",
+        "Jereczek-Fossa BA",
+        "Ost P",
+        "Tree A",
+        "Alongi F",
+        "Arcangeli S",
+        "Blanchard P",
+        "Gomez-Iturriaga A",
+        "Francolini G",
+        "Kishan AU",
+        "Kamran SC",
+        "Loblaw A",
+        "Murthy V",
+        "Sargos P",
+        "Seibert TM",
+        "Shelan M",
+        "Siva S",
+        "Spohn SKB",
+        "Tran PT",
+        "Vapiwala N",
+        "Wiegel T",
+        "Zilli T",
+        "Zaorsky NG",
+        "Kyriakou S",
+        "Emmett L",
+        "Goffin K",
+        "Oprea-Lager D",
+        "Sathekge M",
+        "Gandaglia G",
+        "Roberts MJ",
+        "Tilki D",
+        "Ürün Y",
+        "von Amsberg G",
+        "Marvaso G",
+        "Fendler WP",
+        "Co-IMPACT consortium"
+      ],
+      "journal": "The Lancet. Oncology",
+      "journal_abbr": "Lancet Oncol",
+      "year": "2026",
+      "publication_date_parts": {
+        "Year": "2026",
+        "Month": "Dec"
+      },
+      "online_date_parts": [],
+      "dates": {
+        "received": "2026-7-2",
+        "revised": "2026-8-19",
+        "accepted": "2026-8-20",
+        "medline": "2026-11-30",
+        "pubmed": "2026-11-30",
+        "entrez": "2026-11-30"
+      },
+      "revision_date": "2026-12-02",
+      "doi": "10.1016/s1470-2045(26)00439-0",
+      "pmcid": "",
+      "types": [
+        "Journal Article",
+        "Systematic Review",
+        "Consensus Statement",
+        "Review"
+      ],
+      "corrections": [],
+      "volume": "27",
+      "issue": "12",
+      "pages": "e649-e664",
+      "id": "PMID43112873",
+      "sources": [
+        "Europe PMC",
+        "PubMed"
+      ],
+      "first_discovered": "2026-12-07T09:49:48.921782+00:00",
+      "abstract_sha256": "625afcae02d219129d563a02fcf91d836ced700be3bd9582935cfb53ede556ed",
+      "screening": "pending",
+      "screening_reason": "交集检索命中，尚不能凭词语确定实际人群/干预"
+    },
+    {
+      "pmid": "43137945",
+      "title": "Radiotherapy and Subsequent Toxic Effects in Nodal Oligorecurrent Prostate Cancer: The RHAPSODY Randomized Clinical Trial.",
+      "authors": [
+        "Salazar Vilches CJ",
+        "Wilhite TJ",
+        "Stish BJ",
+        "Phillips RM",
+        "Park SS",
+        "Cameron JD",
+        "O'Byrne JJ",
+        "Timm MA",
+        "Ma J",
+        "Leenstra JL",
+        "Waddle MR",
+        "Choo CR",
+        "Wilson JM",
+        "Hillman DW",
+        "Quevedo JF",
+        "Childs DS",
+        "Karnes RJ",
+        "Lowe VJ",
+        "Kwon ED",
+        "Davis BJ"
+      ],
+      "journal": "JAMA network open",
+      "journal_abbr": "JAMA Netw Open",
+      "year": "2026",
+      "publication_date_parts": {
+        "Year": "2026",
+        "Month": "Dec",
+        "Day": "01"
+      },
+      "online_date_parts": [
+        {
+          "Year": "2026",
+          "Month": "12",
+          "Day": "01"
+        }
+      ],
+      "dates": {
+        "medline": "2026-12-6",
+        "pubmed": "2026-12-4",
+        "entrez": "2026-12-4",
+        "pmc-release": "2026-12-4"
+      },
+      "revision_date": "2026-12-06",
+      "doi": "10.1001/jamanetworkopen.2026.47345",
+      "pmcid": "PMC13839391",
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II"
+      ],
+      "corrections": [
+        {
+          "type": "CommentIn",
+          "pmid": "",
+          "citation": "doi: 10.1001/jamanetworkopen.2026.47360",
+          "note": ""
+        }
+      ],
+      "volume": "9",
+      "issue": "12",
+      "pages": "e2647345",
+      "id": "PMID43137945",
+      "sources": [
+        "Europe PMC",
+        "PubMed"
+      ],
+      "first_discovered": "2026-12-07T09:49:48.921782+00:00",
+      "abstract_sha256": "30b1eadba57e927ea16808163ffcb9830f99f82b51b70ef0d6a1801427dfb33d",
       "screening": "pending_priority",
       "screening_reason": "身份题录及主题词规则通过；实际人群、内容尚待逐篇精读"
     },
@@ -91288,5 +91627,5 @@
       "待筛候选尚未全部人工审阅；Embase、Web of Science、知网、万方未接入"
     ]
   },
-  "content_hash": "0d7044706dfa8823a0ca8f8c5e01a0df8bbca087c56f1e063b5ebc9d09b24e40"
+  "content_hash": "333e2142a96bb3e8549295d12e9720b09ef512252627cc71af7cba5ef7e36b97"
 }

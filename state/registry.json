@@ -43838,7 +43838,7 @@
       "entrez": "2024-5-19",
       "pmc-release": "2024-8-22"
     },
-    "revision_date": "2026-05-18",
+    "revision_date": "2026-12-05",
     "doi": "10.1016/s0140-6736(24)00549-x",
     "pmcid": "PMC7616389",
     "types": [
@@ -43853,6 +43853,12 @@
         "type": "CommentIn",
         "pmid": "38763152",
         "citation": "Lancet. 2024 Jun 1;403(10442):2353-2355. doi: 10.1016/S0140-6736(24)00802-X.",
+        "note": ""
+      },
+      {
+        "type": "CommentIn",
+        "pmid": "38816606",
+        "citation": "Nat Rev Clin Oncol. 2024 Aug;21(8):565. doi: 10.1038/s41571-024-00912-z.",
         "note": ""
       }
     ],
@@ -54963,7 +54969,7 @@
   },
   {
     "pmid": "43033911",
-    "title": "PREDICT: a clinical tool to decide when to include the pelvis in prostate cancer radiotherapy. Development and multicohort external validation.",
+    "title": "PREDICT: A Clinical Tool to Decide When to Include the Pelvis in Prostate Cancer Radiation Therapy. Development and Multicohort External Validation.",
     "authors": [
       "Rosich A",
       "Cuervo B",
@@ -54993,11 +54999,11 @@
       "received": "2026-10-6",
       "revised": "2026-10-30",
       "accepted": "2026-11-3",
-      "medline": "2026-11-15",
       "pubmed": "2026-11-15",
+      "medline": "2026-11-15",
       "entrez": "2026-11-14"
     },
-    "revision_date": "2026-11-14",
+    "revision_date": "2026-11-30",
     "doi": "10.1016/j.prro.2026.11.002",
     "pmcid": "",
     "types": [
@@ -55013,7 +55019,7 @@
       "PubMed"
     ],
     "first_discovered": "2026-11-16T07:58:13.934511+00:00",
-    "abstract_sha256": "796b5a2d09116907988354732c8aa813fe2caa845bad04cf8c82432296be35fc",
+    "abstract_sha256": "9603b173102a4ff02dcad0ea94c509ecd5f18951858e24444aee93c27556b553",
     "screening": "pending",
     "screening_reason": "交集检索命中，尚不能凭词语确定实际人群/干预"
   },
@@ -55106,7 +55112,7 @@
       "entrez": "2026-11-29",
       "pmc-release": "2026-10-13"
     },
-    "revision_date": "2026-11-29",
+    "revision_date": "2026-11-30",
     "doi": "10.1016/j.adro.2026.102234",
     "pmcid": "PMC13815481",
     "types": [
@@ -55123,6 +55129,237 @@
     ],
     "first_discovered": "2026-11-30T09:51:36.201184+00:00",
     "abstract_sha256": "7484c23545d7c4f5d3c16cec3f77ff5f8fc9feb869ef2b12309ebb5e39caf82a",
+    "screening": "pending_priority",
+    "screening_reason": "身份题录及主题词规则通过；实际人群、内容尚待逐篇精读"
+  },
+  {
+    "pmid": "43111500",
+    "title": "Stereotactic body radiotherapy in prostate cancer: integrating local therapy into precision oncology across the disease continuum.",
+    "authors": [
+      "Romero Zoghbi SE",
+      "López Campos F",
+      "Ferrario F",
+      "Subiela JD",
+      "Zaragoza Cocero L",
+      "Navarro Domènech I",
+      "Guardia G",
+      "Gaztañaga M",
+      "Gomis Sellès E",
+      "Laria C",
+      "Agudelo V",
+      "Martínez-Corral R",
+      "Francolini G",
+      "Arcangeli S",
+      "Le Guevelou J",
+      "Marvaso G",
+      "Jereczek-Fossa BA",
+      "Sanz-Rosa D",
+      "Couñago F"
+    ],
+    "journal": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico",
+    "journal_abbr": "Clin Transl Oncol",
+    "year": "2026",
+    "publication_date_parts": {
+      "Year": "2026",
+      "Month": "Nov",
+      "Day": "30"
+    },
+    "online_date_parts": [
+      {
+        "Year": "2026",
+        "Month": "11",
+        "Day": "30"
+      }
+    ],
+    "dates": {
+      "received": "2026-8-30",
+      "accepted": "2026-10-27",
+      "medline": "2026-11-30",
+      "pubmed": "2026-11-30",
+      "entrez": "2026-11-30"
+    },
+    "revision_date": "2026-11-30",
+    "doi": "10.1007/s12094-026-04606-z",
+    "pmcid": "",
+    "types": [
+      "Journal Article",
+      "Review"
+    ],
+    "corrections": [],
+    "volume": "",
+    "issue": "",
+    "pages": "10.1007/s12094-026-04606-z",
+    "id": "PMID43111500",
+    "sources": [
+      "Europe PMC",
+      "PubMed"
+    ],
+    "first_discovered": "2026-12-07T09:49:48.921782+00:00",
+    "abstract_sha256": "63d56ea0b074be946116549327e105d152d470fac8180f9d1021942c063d99e7",
+    "screening": "pending",
+    "screening_reason": "交集检索命中，尚不能凭词语确定实际人群/干预"
+  },
+  {
+    "pmid": "43112873",
+    "title": "Integration of prostate-specific membrane antigen PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM evidence-informed Delphi consensus.",
+    "authors": [
+      "Zamboglou C",
+      "Miszczyk M",
+      "Hölscher T",
+      "Christoforou A",
+      "Draulans C",
+      "Schmidt-Hegemann NS",
+      "Herrmann K",
+      "Calais J",
+      "Guckenberger M",
+      "Hofman MS",
+      "Jereczek-Fossa BA",
+      "Ost P",
+      "Tree A",
+      "Alongi F",
+      "Arcangeli S",
+      "Blanchard P",
+      "Gomez-Iturriaga A",
+      "Francolini G",
+      "Kishan AU",
+      "Kamran SC",
+      "Loblaw A",
+      "Murthy V",
+      "Sargos P",
+      "Seibert TM",
+      "Shelan M",
+      "Siva S",
+      "Spohn SKB",
+      "Tran PT",
+      "Vapiwala N",
+      "Wiegel T",
+      "Zilli T",
+      "Zaorsky NG",
+      "Kyriakou S",
+      "Emmett L",
+      "Goffin K",
+      "Oprea-Lager D",
+      "Sathekge M",
+      "Gandaglia G",
+      "Roberts MJ",
+      "Tilki D",
+      "Ürün Y",
+      "von Amsberg G",
+      "Marvaso G",
+      "Fendler WP",
+      "Co-IMPACT consortium"
+    ],
+    "journal": "The Lancet. Oncology",
+    "journal_abbr": "Lancet Oncol",
+    "year": "2026",
+    "publication_date_parts": {
+      "Year": "2026",
+      "Month": "Dec"
+    },
+    "online_date_parts": [],
+    "dates": {
+      "received": "2026-7-2",
+      "revised": "2026-8-19",
+      "accepted": "2026-8-20",
+      "medline": "2026-11-30",
+      "pubmed": "2026-11-30",
+      "entrez": "2026-11-30"
+    },
+    "revision_date": "2026-12-02",
+    "doi": "10.1016/s1470-2045(26)00439-0",
+    "pmcid": "",
+    "types": [
+      "Journal Article",
+      "Systematic Review",
+      "Consensus Statement",
+      "Review"
+    ],
+    "corrections": [],
+    "volume": "27",
+    "issue": "12",
+    "pages": "e649-e664",
+    "id": "PMID43112873",
+    "sources": [
+      "Europe PMC",
+      "PubMed"
+    ],
+    "first_discovered": "2026-12-07T09:49:48.921782+00:00",
+    "abstract_sha256": "625afcae02d219129d563a02fcf91d836ced700be3bd9582935cfb53ede556ed",
+    "screening": "pending",
+    "screening_reason": "交集检索命中，尚不能凭词语确定实际人群/干预"
+  },
+  {
+    "pmid": "43137945",
+    "title": "Radiotherapy and Subsequent Toxic Effects in Nodal Oligorecurrent Prostate Cancer: The RHAPSODY Randomized Clinical Trial.",
+    "authors": [
+      "Salazar Vilches CJ",
+      "Wilhite TJ",
+      "Stish BJ",
+      "Phillips RM",
+      "Park SS",
+      "Cameron JD",
+      "O'Byrne JJ",
+      "Timm MA",
+      "Ma J",
+      "Leenstra JL",
+      "Waddle MR",
+      "Choo CR",
+      "Wilson JM",
+      "Hillman DW",
+      "Quevedo JF",
+      "Childs DS",
+      "Karnes RJ",
+      "Lowe VJ",
+      "Kwon ED",
+      "Davis BJ"
+    ],
+    "journal": "JAMA network open",
+    "journal_abbr": "JAMA Netw Open",
+    "year": "2026",
+    "publication_date_parts": {
+      "Year": "2026",
+      "Month": "Dec",
+      "Day": "01"
+    },
+    "online_date_parts": [
+      {
+        "Year": "2026",
+        "Month": "12",
+        "Day": "01"
+      }
+    ],
+    "dates": {
+      "medline": "2026-12-6",
+      "pubmed": "2026-12-4",
+      "entrez": "2026-12-4",
+      "pmc-release": "2026-12-4"
+    },
+    "revision_date": "2026-12-06",
+    "doi": "10.1001/jamanetworkopen.2026.47345",
+    "pmcid": "PMC13839391",
+    "types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Clinical Trial, Phase II"
+    ],
+    "corrections": [
+      {
+        "type": "CommentIn",
+        "pmid": "",
+        "citation": "doi: 10.1001/jamanetworkopen.2026.47360",
+        "note": ""
+      }
+    ],
+    "volume": "9",
+    "issue": "12",
+    "pages": "e2647345",
+    "id": "PMID43137945",
+    "sources": [
+      "Europe PMC",
+      "PubMed"
+    ],
+    "first_discovered": "2026-12-07T09:49:48.921782+00:00",
+    "abstract_sha256": "30b1eadba57e927ea16808163ffcb9830f99f82b51b70ef0d6a1801427dfb33d",
     "screening": "pending_priority",
     "screening_reason": "身份题录及主题词规则通过；实际人群、内容尚待逐篇精读"
   },
