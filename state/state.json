@@ -1,16 +1,16 @@
 {
   "source_watermarks": {
     "pubmed": {
-      "through": "2026-12-07T09:49:48.921782+00:00",
-      "persisted_run": "2026-12-07T09-49-48.921782+00-00-f9738eb4",
+      "through": "2026-12-14T15:38:16.954672+00:00",
+      "persisted_run": "2026-12-14T15-38-16.954672+00-00-36cf9cc1",
       "query_version": "2026-09-14.2"
     },
     "europepmc": {
-      "through": "2026-12-07T09:49:48.921782+00:00",
-      "persisted_run": "2026-12-07T09-49-48.921782+00-00-f9738eb4",
+      "through": "2026-12-14T15:38:16.954672+00:00",
+      "persisted_run": "2026-12-14T15-38-16.954672+00-00-36cf9cc1",
       "query_version": "2026-09-14.2"
     }
   },
   "last_history_month": "2026-12",
-  "current_hash": "333e2142a96bb3e8549295d12e9720b09ef512252627cc71af7cba5ef7e36b97"
+  "current_hash": "2f2d4dcc0714efe284eba09555cd0547a590b89b887ad9266981cc074dfacba9"
 }

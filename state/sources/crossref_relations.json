@@ -66,7 +66,7 @@
   },
   "PMID38421252": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:09.761928+00:00",
+    "checked_at": "2026-12-14T15:44:51.189396+00:00",
     "url": "https://api.crossref.org/works/10.1097%2Fju.0000000000003890",
     "doi": "10.1097/ju.0000000000003890",
     "title": [
@@ -79,7 +79,7 @@
   },
   "PMID38421243": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:10.638493+00:00",
+    "checked_at": "2026-12-14T15:44:51.535059+00:00",
     "url": "https://api.crossref.org/works/10.1097%2Fju.0000000000003891",
     "doi": "10.1097/ju.0000000000003891",
     "title": [
@@ -92,7 +92,7 @@
   },
   "PMID37730526": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:11.322301+00:00",
+    "checked_at": "2026-12-14T15:44:51.901875+00:00",
     "url": "https://api.crossref.org/works/10.1016%2Fj.euo.2023.09.002",
     "doi": "10.1016/j.euo.2023.09.002",
     "title": [
@@ -105,7 +105,7 @@
   },
   "PMID38186065": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:12.002420+00:00",
+    "checked_at": "2026-12-14T15:44:52.254775+00:00",
     "url": "https://api.crossref.org/works/10.56434%2Fj.arch.esp.urol.20237610.88",
     "doi": "10.56434/j.arch.esp.urol.20237610.88",
     "title": [
@@ -118,7 +118,7 @@
   },
   "PMID36372736": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:18.895677+00:00",
+    "checked_at": "2026-12-14T15:44:52.683620+00:00",
     "url": "https://api.crossref.org/works/10.1016%2Fj.euo.2022.10.002",
     "doi": "10.1016/j.euo.2022.10.002",
     "title": [
@@ -131,7 +131,7 @@
   },
   "PMID37296924": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:26.649129+00:00",
+    "checked_at": "2026-12-14T15:44:53.078436+00:00",
     "url": "https://api.crossref.org/works/10.3390%2Fcancers15112962",
     "doi": "10.3390/cancers15112962",
     "title": [
@@ -144,7 +144,7 @@
   },
   "PMID34812201": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:17:27.547225+00:00",
+    "checked_at": "2026-12-14T15:44:53.454045+00:00",
     "url": "https://api.crossref.org/works/10.1097%2Fmou.0000000000000946",
     "doi": "10.1097/mou.0000000000000946",
     "title": [
@@ -157,7 +157,7 @@
   },
   "PMID35475128": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:22:04.515807+00:00",
+    "checked_at": "2026-12-14T15:44:53.770779+00:00",
     "url": "https://api.crossref.org/works/10.1002%2Fbco2.73",
     "doi": "10.1002/bco2.73",
     "title": [
@@ -170,7 +170,7 @@
   },
   "PMID32861817": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:22:04.870443+00:00",
+    "checked_at": "2026-12-14T15:44:54.204629+00:00",
     "url": "https://api.crossref.org/works/10.1016%2Fj.ijrobp.2020.08.034",
     "doi": "10.1016/j.ijrobp.2020.08.034",
     "title": [
@@ -183,7 +183,7 @@
   },
   "PMID33914101": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:22:05.221630+00:00",
+    "checked_at": "2026-12-14T15:44:54.602803+00:00",
     "url": "https://api.crossref.org/works/10.1007%2Fs00066-021-01778-1",
     "doi": "10.1007/s00066-021-01778-1",
     "title": [
@@ -196,7 +196,7 @@
   },
   "PMID32150055": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:22:05.432131+00:00",
+    "checked_at": "2026-12-14T15:44:54.967067+00:00",
     "url": "https://api.crossref.org/works/10.1097%2Fmd.0000000000019153",
     "doi": "10.1097/md.0000000000019153",
     "title": [
@@ -209,7 +209,7 @@
   },
   "PMID32933887": {
     "status": "checked",
-    "checked_at": "2026-09-14T10:22:05.833226+00:00",
+    "checked_at": "2026-12-14T15:44:55.350419+00:00",
     "url": "https://api.crossref.org/works/10.1016%2Fj.euo.2020.08.005",
     "doi": "10.1016/j.euo.2020.08.005",
     "title": [

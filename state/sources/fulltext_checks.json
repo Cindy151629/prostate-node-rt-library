@@ -356,12 +356,12 @@
   "PMID40273649": {
     "id": "PMID40273649",
     "seed_id": "A001",
-    "checked_at": "2026-09-14T10:17:28.516474+00:00",
+    "checked_at": "2026-12-14T15:44:55.352810+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 915,
+    "page_chars": 937,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.canrad.2025.104619",
     "attempts": [
@@ -375,20 +375,18 @@
   "PMID40052287": {
     "id": "PMID40052287",
     "seed_id": "A002",
-    "checked_at": "2026-09-14T10:17:28.516927+00:00",
+    "checked_at": "2026-12-14T15:44:56.005420+00:00",
     "body_confirmed": true,
     "pmcid": "PMC11932344",
     "status": "body_obtained",
     "found_ids": {
       "pmcid": "PMC11932344",
-      "pmcid-ver": "PMC11932344.1",
       "pmcaid": "11932344",
       "pmcaiid": "11932344",
       "pmid": "40052287",
-      "doi": "10.1093/jrr/rraf005",
-      "publisher-id": "rraf005"
+      "doi": "10.1093/jrr/rraf005"
     },
-    "body_chars": 27476,
+    "body_chars": 38087,
     "article_title": "Prostate dose escalation may positively impact survival in patients with clinically node-positive prostate cancer definitively treated by radiotherapy: surveillance study of the Japanese Radiation Oncology Study Group (JROSG)",
     "version": "PMC归档全文；出版社版/作者稿需结合归档信息逐条判断",
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11932344/fullTextXML",
@@ -398,17 +396,17 @@
         "status": "body_obtained"
       }
     ],
-    "body_sha256": "1af905586e028d62e8f932c145dd33616aaf90fa450082f01627db2df56719dc"
+    "body_sha256": "c555be541f5651b75b087ad8e14b1f90fb134379edfdc4ac912fe3290477857f"
   },
   "PMID41031987": {
     "id": "PMID41031987",
     "seed_id": "A003",
-    "checked_at": "2026-09-14T10:17:28.520359+00:00",
+    "checked_at": "2026-12-14T15:45:55.144355+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 1014,
+    "page_chars": 1025,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.ijrobp.2025.06.3858",
     "attempts": [
@@ -422,7 +420,7 @@
   "PMID40693104": {
     "id": "PMID40693104",
     "seed_id": "A004",
-    "checked_at": "2026-09-14T10:17:28.521618+00:00",
+    "checked_at": "2026-12-14T15:45:55.607755+00:00",
     "body_confirmed": true,
     "pmcid": "PMC12277652",
     "status": "body_obtained",
@@ -448,7 +446,7 @@
   "PMID37640867": {
     "id": "PMID37640867",
     "seed_id": "A005",
-    "checked_at": "2026-09-14T10:17:28.524746+00:00",
+    "checked_at": "2026-12-14T15:47:07.880149+00:00",
     "body_confirmed": true,
     "pmcid": "PMC10876493",
     "status": "body_obtained",
@@ -474,7 +472,7 @@
   "PMID38946076": {
     "id": "PMID38946076",
     "seed_id": "A006",
-    "checked_at": "2026-09-14T10:17:28.527467+00:00",
+    "checked_at": "2026-12-14T15:48:02.312433+00:00",
     "body_confirmed": true,
     "pmcid": "PMC11215505",
     "status": "body_obtained",
@@ -500,7 +498,7 @@
   "PMID38589463": {
     "id": "PMID38589463",
     "seed_id": "A007",
-    "checked_at": "2026-09-14T10:17:28.530442+00:00",
+    "checked_at": "2026-12-14T15:48:20.236374+00:00",
     "body_confirmed": true,
     "pmcid": "PMC11001889",
     "status": "body_obtained",
@@ -545,12 +543,12 @@
   "PMID37330057": {
     "id": "PMID37330057",
     "seed_id": "A009",
-    "checked_at": "2026-09-14T10:22:08.964204+00:00",
+    "checked_at": "2026-12-14T15:48:35.193857+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "publisher_page_unconfirmed",
     "identity_hint": false,
-    "page_chars": 953,
+    "page_chars": 952,
     "reason": "已取得页面；尚未确认其为对应正文，不以HTTP200当作全文",
     "url": "https://doi.org/10.1016/j.radonc.2023.109746",
     "attempts": [
@@ -564,7 +562,7 @@
   "PMID38847441": {
     "id": "PMID38847441",
     "seed_id": "A008",
-    "checked_at": "2026-09-14T10:22:08.595225+00:00",
+    "checked_at": "2026-12-14T15:48:34.940992+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "access_restricted",
@@ -600,7 +598,7 @@
   "PMID37186452": {
     "id": "PMID37186452",
     "seed_id": "A011",
-    "checked_at": "2026-09-14T10:22:09.936066+00:00",
+    "checked_at": "2026-12-14T15:50:42.568257+00:00",
     "body_confirmed": false,
     "pmcid": "",
     "status": "access_restricted",
@@ -617,7 +615,7 @@
   "PMID35226380": {
     "id": "PMID35226380",
     "seed_id": "A012",
-    "checked_at": "2026-09-14T10:22:10.136101+00:00",
+    "checked_at": "2026-12-14T15:50:42.755075+00:00",
     "body_confirmed": true,
     "pmcid": "PMC9311819",
     "status": "body_obtained",
@@ -691,7 +689,7 @@
   "PMID37652494": {
     "id": "PMID37652494",
     "seed_id": "A010",
-    "checked_at": "2026-09-14T10:22:09.132897+00:00",
+    "checked_at": "2026-12-14T15:48:35.855922+00:00",
     "body_confirmed": false,
     "pmcid": "PMC10500494",
     "status": "access_restricted",
@@ -701,7 +699,7 @@
       {
         "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10500494/fullTextXML",
         "status": "access_failed",
-        "error": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10500494/fullTextXML: HTTP Error 404: Not Found"
+        "error": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10500494/fullTextXML: HTTP Error 500: "
       },
       {
         "url": "https://doi.org/10.21873/invivo.13341",

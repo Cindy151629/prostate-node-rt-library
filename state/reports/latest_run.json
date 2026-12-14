@@ -1,176 +1,176 @@
 {
-  "id": "2026-12-07T09-49-48.921782+00-00-f9738eb4",
-  "started_at": "2026-12-07T09:49:48.921782+00:00",
-  "mode": "history",
+  "id": "2026-12-14T15-38-16.954672+00-00-36cf9cc1",
+  "started_at": "2026-12-14T15:38:16.954672+00:00",
+  "mode": "weekly",
   "query_version": "2026-09-14.2",
   "notes_policy": "自动更新保留笔记；来源变化则撤销内容已核对状态；候选不自动生成中文结论",
   "queries": [
     {
       "source": "pubmed",
       "branch": "broad",
-      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract])",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:49:49.222227+00:00",
+      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND ((\"2026/09/08\"[PDAT] : \"2026/12/14\"[PDAT]) OR (\"2026/09/08\"[EDAT] : \"2026/12/14\"[EDAT]) OR (\"2026/09/08\"[MDAT] : \"2026/12/14\"[MDAT]) OR (\"2026/09/08\"[CRDT] : \"2026/12/14\"[CRDT]))",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:17.146350+00:00",
       "status": "success",
-      "hits": 984,
-      "fetched": 984,
+      "hits": 115,
+      "fetched": 115,
       "pagination_complete": true
     },
     {
       "source": "pubmed",
       "branch": "initial",
-      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (cN1[Title/Abstract] OR definitive[Title/Abstract] OR \"newly diagnosed\"[Title/Abstract])",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:49:50.043343+00:00",
+      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (cN1[Title/Abstract] OR definitive[Title/Abstract] OR \"newly diagnosed\"[Title/Abstract]) AND ((\"2026/09/08\"[PDAT] : \"2026/12/14\"[PDAT]) OR (\"2026/09/08\"[EDAT] : \"2026/12/14\"[EDAT]) OR (\"2026/09/08\"[MDAT] : \"2026/12/14\"[MDAT]) OR (\"2026/09/08\"[CRDT] : \"2026/12/14\"[CRDT]))",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:17.538089+00:00",
       "status": "success",
-      "hits": 185,
-      "fetched": 185,
+      "hits": 25,
+      "fetched": 25,
       "pagination_complete": true
     },
     {
       "source": "pubmed",
       "branch": "postoperative",
-      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (prostatectom*[Title/Abstract] OR postoperative[Title/Abstract])",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:49:50.602775+00:00",
+      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (prostatectom*[Title/Abstract] OR postoperative[Title/Abstract]) AND ((\"2026/09/08\"[PDAT] : \"2026/12/14\"[PDAT]) OR (\"2026/09/08\"[EDAT] : \"2026/12/14\"[EDAT]) OR (\"2026/09/08\"[MDAT] : \"2026/12/14\"[MDAT]) OR (\"2026/09/08\"[CRDT] : \"2026/12/14\"[CRDT]))",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:17.991554+00:00",
       "status": "success",
-      "hits": 483,
-      "fetched": 483,
+      "hits": 56,
+      "fetched": 56,
       "pagination_complete": true
     },
     {
       "source": "pubmed",
       "branch": "recurrent",
-      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (recurren*[Title/Abstract] OR salvage[Title/Abstract] OR persist*[Title/Abstract])",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:49:50.947695+00:00",
+      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (recurren*[Title/Abstract] OR salvage[Title/Abstract] OR persist*[Title/Abstract]) AND ((\"2026/09/08\"[PDAT] : \"2026/12/14\"[PDAT]) OR (\"2026/09/08\"[EDAT] : \"2026/12/14\"[EDAT]) OR (\"2026/09/08\"[MDAT] : \"2026/12/14\"[MDAT]) OR (\"2026/09/08\"[CRDT] : \"2026/12/14\"[CRDT]))",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:18.331539+00:00",
       "status": "success",
-      "hits": 494,
-      "fetched": 494,
+      "hits": 71,
+      "fetched": 71,
       "pagination_complete": true
     },
     {
       "source": "pubmed",
       "branch": "technique",
-      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (dose[Title/Abstract] OR toxicity[Title/Abstract] OR \"elective nodal\"[Title/Abstract] OR \"whole pelvis\"[Title/Abstract] OR reirradiation[Title/Abstract])",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:49:51.907402+00:00",
+      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (dose[Title/Abstract] OR toxicity[Title/Abstract] OR \"elective nodal\"[Title/Abstract] OR \"whole pelvis\"[Title/Abstract] OR reirradiation[Title/Abstract]) AND ((\"2026/09/08\"[PDAT] : \"2026/12/14\"[PDAT]) OR (\"2026/09/08\"[EDAT] : \"2026/12/14\"[EDAT]) OR (\"2026/09/08\"[MDAT] : \"2026/12/14\"[MDAT]) OR (\"2026/09/08\"[CRDT] : \"2026/12/14\"[CRDT]))",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:18.747047+00:00",
       "status": "success",
-      "hits": 312,
-      "fetched": 312,
+      "hits": 43,
+      "fetched": 43,
       "pagination_complete": true
     },
     {
       "source": "pubmed",
       "branch": "guidelines",
-      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (guideline[Publication Type] OR review[Publication Type] OR consensus[Title/Abstract])",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:49:52.484749+00:00",
+      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"node-positive\"[Title/Abstract] OR \"node positive\"[Title/Abstract] OR \"lymph node metastas*\"[Title/Abstract] OR \"nodal metastas*\"[Title/Abstract] OR \"nodal recurren*\"[Title/Abstract] OR \"lymph node recurren*\"[Title/Abstract] OR cN1[Title/Abstract] OR pN1[Title/Abstract] OR M1a[Title/Abstract]) AND (radiotherap*[Title/Abstract] OR \"radiation therapy\"[Title/Abstract] OR irradiation[Title/Abstract] OR SBRT[Title/Abstract] OR SABR[Title/Abstract] OR ENRT[Title/Abstract]) AND (guideline[Publication Type] OR review[Publication Type] OR consensus[Title/Abstract]) AND ((\"2026/09/08\"[PDAT] : \"2026/12/14\"[PDAT]) OR (\"2026/09/08\"[EDAT] : \"2026/12/14\"[EDAT]) OR (\"2026/09/08\"[MDAT] : \"2026/12/14\"[MDAT]) OR (\"2026/09/08\"[CRDT] : \"2026/12/14\"[CRDT]))",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:19.155393+00:00",
       "status": "success",
-      "hits": 198,
-      "fetched": 198,
+      "hits": 24,
+      "fetched": 24,
       "pagination_complete": true
     },
     {
       "source": "pubmed",
       "branch": "trials",
-      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"PEACE V\"[Title/Abstract] OR \"PEACE V-STORM\"[Title/Abstract] OR \"OLIGOPELVIS\"[Title/Abstract] OR \"PLATIN\"[Title/Abstract] OR \"PROPER trial\"[Title/Abstract] OR \"PROPER study\"[Title/Abstract] OR \"PRIMENOD\"[Title/Abstract] OR \"PROQURE\"[Title/Abstract] OR \"POINTER-PC\"[Title/Abstract] OR \"PRIME trial\"[Title/Abstract])",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:49:52.991578+00:00",
+      "query": "(\"Prostatic Neoplasms\"[MeSH Terms] OR prostate[Title/Abstract] OR prostatic[Title/Abstract]) AND (\"PEACE V\"[Title/Abstract] OR \"PEACE V-STORM\"[Title/Abstract] OR \"OLIGOPELVIS\"[Title/Abstract] OR \"PLATIN\"[Title/Abstract] OR \"PROPER trial\"[Title/Abstract] OR \"PROPER study\"[Title/Abstract] OR \"PRIMENOD\"[Title/Abstract] OR \"PROQURE\"[Title/Abstract] OR \"POINTER-PC\"[Title/Abstract] OR \"PRIME trial\"[Title/Abstract]) AND ((\"2026/09/08\"[PDAT] : \"2026/12/14\"[PDAT]) OR (\"2026/09/08\"[EDAT] : \"2026/12/14\"[EDAT]) OR (\"2026/09/08\"[MDAT] : \"2026/12/14\"[MDAT]) OR (\"2026/09/08\"[CRDT] : \"2026/12/14\"[CRDT]))",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:19.528022+00:00",
       "status": "success",
-      "hits": 63,
-      "fetched": 63,
+      "hits": 10,
+      "fetched": 10,
       "pagination_complete": true
     },
     {
       "source": "europepmc",
       "branch": "broad",
-      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT)",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:49:56.108852+00:00",
+      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (FIRST_PDATE:[2026-09-08 TO 2026-12-14] OR FIRST_IDATE:[2026-09-08 TO 2026-12-14] OR UPDATE_DATE:[2026-09-08 TO 2026-12-14])",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:45.693380+00:00",
       "status": "success",
-      "hits": 949,
-      "fetched": 949,
+      "hits": 101,
+      "fetched": 101,
       "pagination_complete": true
     },
     {
       "source": "europepmc",
       "branch": "initial",
-      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (TITLE_ABS:cN1 OR TITLE_ABS:definitive OR TITLE_ABS:\"newly diagnosed\")",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:50:12.381943+00:00",
+      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (TITLE_ABS:cN1 OR TITLE_ABS:definitive OR TITLE_ABS:\"newly diagnosed\") AND (FIRST_PDATE:[2026-09-08 TO 2026-12-14] OR FIRST_IDATE:[2026-09-08 TO 2026-12-14] OR UPDATE_DATE:[2026-09-08 TO 2026-12-14])",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:52.948953+00:00",
       "status": "success",
-      "hits": 180,
-      "fetched": 180,
+      "hits": 25,
+      "fetched": 25,
       "pagination_complete": true
     },
     {
       "source": "europepmc",
       "branch": "postoperative",
-      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (TITLE_ABS:prostatectom* OR TITLE_ABS:postoperative)",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:50:56.976295+00:00",
+      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (TITLE_ABS:prostatectom* OR TITLE_ABS:postoperative) AND (FIRST_PDATE:[2026-09-08 TO 2026-12-14] OR FIRST_IDATE:[2026-09-08 TO 2026-12-14] OR UPDATE_DATE:[2026-09-08 TO 2026-12-14])",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:53.967727+00:00",
       "status": "success",
-      "hits": 447,
-      "fetched": 447,
+      "hits": 46,
+      "fetched": 46,
       "pagination_complete": true
     },
     {
       "source": "europepmc",
       "branch": "recurrent",
-      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (TITLE_ABS:recurren* OR TITLE_ABS:salvage OR TITLE_ABS:persist*)",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:52:18.431302+00:00",
+      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (TITLE_ABS:recurren* OR TITLE_ABS:salvage OR TITLE_ABS:persist*) AND (FIRST_PDATE:[2026-09-08 TO 2026-12-14] OR FIRST_IDATE:[2026-09-08 TO 2026-12-14] OR UPDATE_DATE:[2026-09-08 TO 2026-12-14])",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:38:59.659083+00:00",
       "status": "success",
-      "hits": 466,
-      "fetched": 466,
+      "hits": 61,
+      "fetched": 61,
       "pagination_complete": true
     },
     {
       "source": "europepmc",
       "branch": "technique",
-      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (TITLE_ABS:dose OR TITLE_ABS:toxicity OR TITLE_ABS:\"elective nodal\" OR TITLE_ABS:\"whole pelvis\" OR TITLE_ABS:reirradiation)",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:52:29.425387+00:00",
+      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (TITLE_ABS:dose OR TITLE_ABS:toxicity OR TITLE_ABS:\"elective nodal\" OR TITLE_ABS:\"whole pelvis\" OR TITLE_ABS:reirradiation) AND (FIRST_PDATE:[2026-09-08 TO 2026-12-14] OR FIRST_IDATE:[2026-09-08 TO 2026-12-14] OR UPDATE_DATE:[2026-09-08 TO 2026-12-14])",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:39:59.521968+00:00",
       "status": "success",
-      "hits": 300,
-      "fetched": 300,
+      "hits": 37,
+      "fetched": 37,
       "pagination_complete": true
     },
     {
       "source": "europepmc",
       "branch": "guidelines",
-      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (PUB_TYPE:review OR TITLE_ABS:guideline OR TITLE_ABS:consensus)",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:52:45.786974+00:00",
+      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"node-positive\" OR TITLE_ABS:\"node positive\" OR TITLE_ABS:\"lymph node metastasis\" OR TITLE_ABS:\"lymph node metastases\" OR TITLE_ABS:\"nodal metastasis\" OR TITLE_ABS:\"nodal metastases\" OR TITLE_ABS:\"nodal recurrence\" OR TITLE_ABS:\"lymph node recurrence\" OR TITLE_ABS:cN1 OR TITLE_ABS:pN1 OR TITLE_ABS:M1a) AND (TITLE_ABS:radiotherap* OR TITLE_ABS:\"radiation therapy\" OR TITLE_ABS:irradiation OR TITLE_ABS:SBRT OR TITLE_ABS:SABR OR TITLE_ABS:ENRT) AND (PUB_TYPE:review OR TITLE_ABS:guideline OR TITLE_ABS:consensus) AND (FIRST_PDATE:[2026-09-08 TO 2026-12-14] OR FIRST_IDATE:[2026-09-08 TO 2026-12-14] OR UPDATE_DATE:[2026-09-08 TO 2026-12-14])",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:40:29.141401+00:00",
       "status": "success",
-      "hits": 194,
-      "fetched": 194,
+      "hits": 22,
+      "fetched": 22,
       "pagination_complete": true
     },
     {
       "source": "europepmc",
       "branch": "trials",
-      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"PEACE V\" OR TITLE_ABS:\"PEACE V-STORM\" OR TITLE_ABS:\"OLIGOPELVIS\" OR TITLE_ABS:\"PLATIN\" OR TITLE_ABS:\"PROPER trial\" OR TITLE_ABS:\"PROPER study\" OR TITLE_ABS:\"PRIMENOD\" OR TITLE_ABS:\"PROQURE\" OR TITLE_ABS:\"POINTER-PC\" OR TITLE_ABS:\"PRIME trial\")",
-      "from": null,
-      "to": "2026-12-07",
-      "started_at": "2026-12-07T09:53:06.257718+00:00",
+      "query": "(TITLE_ABS:prostate OR TITLE_ABS:prostatic) AND (TITLE_ABS:\"PEACE V\" OR TITLE_ABS:\"PEACE V-STORM\" OR TITLE_ABS:\"OLIGOPELVIS\" OR TITLE_ABS:\"PLATIN\" OR TITLE_ABS:\"PROPER trial\" OR TITLE_ABS:\"PROPER study\" OR TITLE_ABS:\"PRIMENOD\" OR TITLE_ABS:\"PROQURE\" OR TITLE_ABS:\"POINTER-PC\" OR TITLE_ABS:\"PRIME trial\") AND (FIRST_PDATE:[2026-09-08 TO 2026-12-14] OR FIRST_IDATE:[2026-09-08 TO 2026-12-14] OR UPDATE_DATE:[2026-09-08 TO 2026-12-14])",
+      "from": "2026-09-08",
+      "to": "2026-12-14",
+      "started_at": "2026-12-14T15:42:55.922548+00:00",
       "status": "success",
-      "hits": 67,
-      "fetched": 67,
+      "hits": 8,
+      "fetched": 8,
       "pagination_complete": true
     }
   ],
@@ -180,57 +180,57 @@
   },
   "metadata_errors": {},
   "metadata_count": {
-    "pubmed": 1047,
-    "europepmc": 1028
+    "pubmed": 274,
+    "europepmc": 260
   },
   "crossref_versions": {
     "checks": [
       {
-        "id": "PMID29626845",
+        "id": "PMID38421252",
         "status": "checked"
       },
       {
-        "id": "PMID30503072",
+        "id": "PMID38421243",
         "status": "checked"
       },
       {
-        "id": "PMID31177044",
+        "id": "PMID37730526",
         "status": "checked"
       },
       {
-        "id": "PMID31673659",
+        "id": "PMID38186065",
         "status": "checked"
       },
       {
-        "id": "PMID29315174",
+        "id": "PMID36372736",
         "status": "checked"
       },
       {
-        "id": "PMID26895459",
+        "id": "PMID37296924",
         "status": "checked"
       },
       {
-        "id": "PMID25326142",
+        "id": "PMID34812201",
         "status": "checked"
       },
       {
-        "id": "PMID42457454",
+        "id": "PMID35475128",
         "status": "checked"
       },
       {
-        "id": "PMID42457456",
+        "id": "PMID32861817",
         "status": "checked"
       },
       {
-        "id": "PMID41421764",
+        "id": "PMID33914101",
         "status": "checked"
       },
       {
-        "id": "PMID40516971",
+        "id": "PMID32150055",
         "status": "checked"
       },
       {
-        "id": "PMID40940889",
+        "id": "PMID32933887",
         "status": "checked"
       }
     ],
@@ -241,59 +241,47 @@
   "status": "success",
   "local_snapshot_validated": true,
   "cloud_published": false,
-  "content_hash": "333e2142a96bb3e8549295d12e9720b09ef512252627cc71af7cba5ef7e36b97",
+  "content_hash": "2f2d4dcc0714efe284eba09555cd0547a590b89b887ad9266981cc074dfacba9",
   "reading_changes": {
     "added": [],
     "updated": [
-      "PMID37730526",
-      "PMID36372736",
-      "PMID34812201",
-      "PMID32861817",
-      "PMID33914101",
-      "PMID32933887",
-      "PMID31200844",
-      "PMID38763153",
-      "PMID29626845",
-      "PMID30503072",
-      "PMID31177044",
-      "PMID31673659",
-      "PMID29315174",
-      "PMID26895459",
-      "PMID25326142"
+      "PMID40273649",
+      "PMID40052287",
+      "PMID41031987",
+      "PMID37330057",
+      "PMID37652494"
     ],
     "removed": []
   },
   "candidate_changes": {
     "added": [
-      "PMID43111500",
-      "PMID43112873",
-      "PMID43137945"
+      "PMID43165110",
+      "PMID43169615"
     ],
     "updated": [
-      "PMID38763153",
-      "PMID43033911",
-      "PMID43107013"
+      "PMID38614820",
+      "PMID43137945"
     ],
     "removed": []
   },
   "counts": {
     "reading": 175,
-    "registry": 1076,
-    "pending": 864,
+    "registry": 1078,
+    "pending": 866,
     "excluded": 35,
     "important": 3,
     "conflicts": 0
   },
   "screening_counts": {
-    "pending": 767,
-    "pending_priority": 97,
+    "pending": 768,
+    "pending_priority": 98,
     "excluded": 35,
     "important": 3
   },
-  "finished_at": "2026-12-07T10:01:25.337957+00:00",
+  "finished_at": "2026-12-14T15:50:55.282261+00:00",
   "network": {
-    "requests": 56,
-    "fresh": 52,
+    "requests": 47,
+    "fresh": 43,
     "cache": 0,
     "failed": 4
   }

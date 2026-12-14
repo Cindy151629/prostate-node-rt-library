@@ -43587,7 +43587,7 @@
       "pubmed": "2024-4-14",
       "entrez": "2024-4-13"
     },
-    "revision_date": "2025-01-23",
+    "revision_date": "2026-12-10",
     "doi": "10.1016/j.eururo.2024.03.027",
     "pmcid": "",
     "types": [
@@ -55334,13 +55334,14 @@
       "entrez": "2026-12-4",
       "pmc-release": "2026-12-4"
     },
-    "revision_date": "2026-12-06",
+    "revision_date": "2026-12-08",
     "doi": "10.1001/jamanetworkopen.2026.47345",
     "pmcid": "PMC13839391",
     "types": [
+      "Clinical Trial, Phase II",
       "Journal Article",
-      "Randomized Controlled Trial",
-      "Clinical Trial, Phase II"
+      "Multicenter Study",
+      "Randomized Controlled Trial"
     ],
     "corrections": [
       {
@@ -55362,6 +55363,116 @@
     "abstract_sha256": "30b1eadba57e927ea16808163ffcb9830f99f82b51b70ef0d6a1801427dfb33d",
     "screening": "pending_priority",
     "screening_reason": "身份题录及主题词规则通过；实际人群、内容尚待逐篇精读"
+  },
+  {
+    "pmid": "43165110",
+    "title": "Elective pelvic nodal irradiation in high-risk prostate cancer: are we still asking the right question?",
+    "authors": [
+      "Couñago F",
+      "Ocanto A",
+      "Ost P",
+      "Sancho G",
+      "Zilli T",
+      "López-Campos F"
+    ],
+    "journal": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico",
+    "journal_abbr": "Clin Transl Oncol",
+    "year": "2026",
+    "publication_date_parts": {
+      "Year": "2026",
+      "Month": "Dec",
+      "Day": "10"
+    },
+    "online_date_parts": [
+      {
+        "Year": "2026",
+        "Month": "12",
+        "Day": "10"
+      }
+    ],
+    "dates": {
+      "received": "2026-5-30",
+      "accepted": "2026-10-10",
+      "medline": "2026-12-10",
+      "pubmed": "2026-12-10",
+      "entrez": "2026-12-10"
+    },
+    "revision_date": "2026-12-10",
+    "doi": "10.1007/s12094-026-04592-2",
+    "pmcid": "",
+    "types": [
+      "Editorial"
+    ],
+    "corrections": [],
+    "volume": "",
+    "issue": "",
+    "pages": "10.1007/s12094-026-04592-2",
+    "id": "PMID43165110",
+    "sources": [
+      "Europe PMC",
+      "PubMed"
+    ],
+    "first_discovered": "2026-12-14T15:38:16.954672+00:00",
+    "abstract_sha256": "44d9312fd015cf0632cf6b1bd671a82de87a2a6ea886a9da2e837fdf7e6c25c0",
+    "screening": "pending_priority",
+    "screening_reason": "身份题录及主题词规则通过；实际人群、内容尚待逐篇精读"
+  },
+  {
+    "pmid": "43169615",
+    "title": "Risk factors for the development of vesicourethral anastomotic stenosis following laparoscopic radical prostatectomy.",
+    "authors": [
+      "Onen E",
+      "Ekici O",
+      "Akgun U",
+      "Yerlikaya O",
+      "Aric G",
+      "Erdogan A",
+      "Caglayan V",
+      "Avci S",
+      "Sari E",
+      "Oner S"
+    ],
+    "journal": "Experimental and therapeutic medicine",
+    "journal_abbr": "Exp Ther Med",
+    "year": "2027",
+    "publication_date_parts": {
+      "Year": "2027",
+      "Month": "Jan"
+    },
+    "online_date_parts": [
+      {
+        "Year": "2026",
+        "Month": "11",
+        "Day": "19"
+      }
+    ],
+    "dates": {
+      "received": "2026-6-12",
+      "accepted": "2026-10-7",
+      "medline": "2026-12-11",
+      "pubmed": "2026-12-11",
+      "entrez": "2026-12-11",
+      "pmc-release": "2026-11-19"
+    },
+    "revision_date": "2026-12-12",
+    "doi": "10.3892/etm.2026.13365",
+    "pmcid": "PMC13853216",
+    "types": [
+      "Journal Article"
+    ],
+    "corrections": [],
+    "volume": "33",
+    "issue": "1",
+    "pages": "16",
+    "id": "PMID43169615",
+    "sources": [
+      "Europe PMC",
+      "PubMed"
+    ],
+    "first_discovered": "2026-12-14T15:38:16.954672+00:00",
+    "abstract_sha256": "9264f4e119ca90c7c66d391241344c9384bf8398f908da0df9a6b0938b4086b5",
+    "screening": "pending",
+    "screening_reason": "交集检索命中，尚不能凭词语确定实际人群/干预"
   },
   {
     "pmid": "6408782",
